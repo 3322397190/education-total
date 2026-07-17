@@ -1,0 +1,3470 @@
+{
+  "qa_pairs": [
+    {
+      "question": "数据挖掘的经典流程CRISP-DM中，第一步是（ ）",
+      "answer": "业务理解",
+      "options": [
+        "数据清洗",
+        "模型评估",
+        "业务理解",
+        "数据准备"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "以下哪个不属于数据挖掘的主要任务（ ）",
+      "answer": "数据库查询优化",
+      "options": [
+        "聚类分析",
+        "数据库查询优化",
+        "分类预测",
+        "关联分析"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "数据挖掘与机器学习的核心区别在于（ ）",
+      "answer": "数据挖掘更强调从数据中发现可理解的知识模式",
+      "options": [
+        "数据挖掘只能处理结构化数据",
+        "机器学习不需要数据预处理",
+        "数据挖掘更强调从数据中发现可理解的知识模式",
+        "两者完全一样"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "KDD（知识发现）过程的正确顺序是（ ）",
+      "answer": "数据选择→预处理→变换→数据挖掘→解释评估",
+      "options": [
+        "数据选择→预处理→变换→数据挖掘→解释评估",
+        "预处理→数据挖掘→变换→数据选择→解释评估",
+        "数据挖掘→预处理→数据选择→变换→解释评估",
+        "数据选择→变换→预处理→数据挖掘→解释评估"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "下列哪种数据类型不属于结构化数据（ ）",
+      "answer": "文本评论",
+      "options": [
+        "Excel表格",
+        "文本评论",
+        "CSV文件",
+        "数据库表"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "数据挖掘中，'过拟合'现象指的是（ ）",
+      "answer": "模型过于复杂，对训练数据拟合很好但对新数据预测效果差",
+      "options": [
+        "数据量太大导致训练缓慢",
+        "特征数量太少导致无法训练",
+        "模型过于复杂，对训练数据拟合很好但对新数据预测效果差",
+        "模型过于简单无法拟合数据"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "CRISP-DM流程中，'数据理解'阶段的主要任务是（ ）",
+      "answer": "收集初始数据，描述数据，探索数据，检验数据质量",
+      "options": [
+        "部署模型到生产环境",
+        "收集初始数据，描述数据，探索数据，检验数据质量",
+        "建立预测模型",
+        "制定项目计划"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "以下哪种属于数据挖掘的描述性任务（ ）",
+      "answer": "聚类分析",
+      "options": [
+        "回归预测",
+        "异常检测",
+        "分类预测",
+        "聚类分析"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "数据挖掘的预测性任务不包括（ ）",
+      "answer": "关联分析",
+      "options": [
+        "分类",
+        "关联分析",
+        "回归",
+        "时间序列预测"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "'啤酒和尿布'的故事属于哪种数据挖掘任务（ ）",
+      "answer": "关联规则挖掘",
+      "options": [
+        "关联规则挖掘",
+        "回归分析",
+        "分类",
+        "聚类"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "以下哪个是数据挖掘面临的挑战（ ）",
+      "answer": "高维数据带来的维度灾难",
+      "options": [
+        "计算机算力过剩",
+        "高维数据带来的维度灾难",
+        "算法太多无从选择",
+        "数据量总是太小"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "监督学习与无监督学习的主要区别在于（ ）",
+      "answer": "训练数据是否有标签",
+      "options": [
+        "数据量大小",
+        "是否需要GPU",
+        "模型是否使用神经网络",
+        "训练数据是否有标签"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "数据仓库的四个基本特征是（ ）",
+      "answer": "面向主题、集成、时变、非易失",
+      "options": [
+        "面向过程、集中、动态、临时",
+        "面向主题、集成、时变、非易失",
+        "面向应用、分散、实时、易失",
+        "面向事务、独立、静态、持久"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "OLAP与OLTP的核心区别是（ ）",
+      "answer": "OLAP用于分析决策，OLTP用于日常事务处理",
+      "options": [
+        "OLAP用于分析决策，OLTP用于日常事务处理",
+        "两者没有区别",
+        "OLTP用于分析决策，OLAP用于日常事务",
+        "OLAP速度更慢"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "数据挖掘中'知识'的特性不包括（ ）",
+      "answer": "知识必须是确定的、不可更新的",
+      "options": [
+        "有趣的(interesting)",
+        "可理解的(understandable)",
+        "有效的(valid)",
+        "知识必须是确定的、不可更新的"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "数据挖掘是从大量数据中挖掘出有趣的模式和（ ）的过程",
+      "answer": "知识",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "CRISP-DM流程包含六个阶段：业务理解、数据理解、数据准备、建模、评估和（ ）",
+      "answer": "部署",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "KDD的全称是数据库中的（ ）",
+      "answer": "知识发现",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "数据仓库是为（ ）决策支持而设计的数据集合",
+      "answer": "管理",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "在数据挖掘任务中，需要标签数据的称为（ ）学习",
+      "answer": "监督",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "数据挖掘的三个主要步骤：数据准备、（ ）、结果解释",
+      "answer": "数据挖掘",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "数据挖掘中，输入数据质量（ ），输出结果就不可靠。这个概念简称GIGO",
+      "answer": "差",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "数据挖掘项目的一个关键原则是，80%的工作量花在（ ）上",
+      "answer": "数据准备",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "简述数据挖掘和传统统计分析的主要区别。",
+      "answer": "数据挖掘面向大规模数据集，侧重模式发现和预测，无需预先假设；传统统计分析侧重假设检验和推断，数据规模相对较小，需要先提出假设再用数据验证。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是数据仓库？它与数据库有什么区别？",
+      "answer": "数据仓库是面向主题的、集成的、随时间变化的、非易失的数据集合，用于支持决策分析。数据库用于日常事务处理（OLTP），数据仓库用于分析决策（OLAP）。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "definition",
+      "difficulty": "medium"
+    },
+    {
+      "question": "数据挖掘面临哪些主要挑战？",
+      "answer": "1)海量数据的高效处理能力；2)高维数据的维度灾难；3)数据类型多样化(结构化/半结构化/非结构化)；4)数据质量问题(噪声、缺失、不一致)；5)结果的可解释性；6)隐私保护与数据安全。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "enumeration",
+      "difficulty": "medium"
+    },
+    {
+      "question": "举例说明数据挖掘在金融领域的典型应用场景。",
+      "answer": "1)信用评分：基于用户历史数据预测违约风险；2)欺诈检测：识别异常交易模式；3)客户细分：根据消费行为进行客户群体聚类；4)股票预测：基于时间序列预测股价趋势。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "example",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是数据挖掘？它包含哪些核心步骤？",
+      "answer": "数据挖掘是从大量数据中自动或半自动地发现隐藏的、有趣模式的过程。核心步骤包括：数据清洗（去除噪声）、数据集成（合并多源数据）、数据选择（提取相关数据）、数据变换（变换成适合挖掘的形式）、数据挖掘（应用算法提取模式）、模式评估与知识表示。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "definition",
+      "difficulty": "easy"
+    },
+    {
+      "question": "简述半结构化数据的特点并举例说明。",
+      "answer": "半结构化数据具有自描述特征，不符合严格的行列表结构但包含标记或标签来分隔语义元素。例如：XML文件、JSON文档、HTML网页。这类数据缺乏固定模式但有内部层次结构。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "definition",
+      "difficulty": "medium"
+    },
+    {
+      "question": "描述数据挖掘项目的业务理解阶段应该完成哪些工作。",
+      "answer": "业务理解阶段需要：确定业务目标和需求；将业务问题转化为数据挖掘问题；制定项目计划和初步策略；确定成功标准（如模型准确率需达90%以上）。这确保了后续技术工作与业务目标对齐。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "process",
+      "difficulty": "hard"
+    },
+    {
+      "question": "为什么数据挖掘中常出现'维度灾难'？如何缓解？",
+      "answer": "维度灾难指随着特征维度增加，数据空间变得极其稀疏，样本之间距离趋于相等，导致距离度量失效。缓解方法：特征选择（去除无关特征）、降维（PCA/t-SNE）、正则化（L1/L2）、增加训练样本量。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据挖掘基础",
+      "type": "reason",
+      "difficulty": "hard"
+    },
+    {
+      "question": "数据清洗的主要任务不包括（ ）",
+      "answer": "特征提取",
+      "options": [
+        "不一致数据纠正",
+        "缺失值处理",
+        "特征提取",
+        "噪声处理"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "处理缺失值时，以下哪种方法可能引入最大偏差（ ）",
+      "answer": "用均值填充所有缺失值且不对填充值做标记",
+      "options": [
+        "用均值填充所有缺失值且不对填充值做标记",
+        "用多重插补方法",
+        "用KNN方法预测缺失值",
+        "删除含缺失值的记录"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Min-Max归一化将数据映射到的区间是（ ）",
+      "answer": "[0, 1]",
+      "options": [
+        "[0, 1]",
+        "[-∞, +∞]",
+        "[-1, 1]",
+        "[0, 100]"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Z-score标准化的计算公式是（ ）",
+      "answer": "(x-μ)/σ",
+      "options": [
+        "x/σ",
+        "(x-μ)/σ",
+        "(x-min)/(max-min)",
+        "x/max(x)"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "哪种方法不属于数据规约（ ）",
+      "answer": "数据增强",
+      "options": [
+        "维归约（如PCA）",
+        "数量归约（如抽样）",
+        "数据压缩",
+        "数据增强"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "使用箱线图检测异常值时，通常将超出哪个范围的值视为异常（ ）",
+      "answer": "超出[Q1-1.5×IQR, Q3+1.5×IQR]",
+      "options": [
+        "超出[Q1, Q3]",
+        "超出[μ-2σ, μ+2σ]",
+        "超出[Q1-1.5×IQR, Q3+1.5×IQR]",
+        "超出[μ-σ, μ+σ]"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "数据集成时，实体识别问题通常指（ ）",
+      "answer": "不同数据源中同一实体有不同名称",
+      "options": [
+        "无法连接数据库",
+        "数据格式不兼容",
+        "不同数据源中同一实体有不同名称",
+        "数据量过大"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "One-Hot编码的主要缺点是（ ）",
+      "answer": "当类别数量很多时会产生大量稀疏特征",
+      "options": [
+        "当类别数量很多时会产生大量稀疏特征",
+        "会丢失数据顺序信息",
+        "仅适用于数值型变量",
+        "无法处理连续变量"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "使用中位数填充缺失值相比均值填充的优势是（ ）",
+      "answer": "对异常值更加鲁棒",
+      "options": [
+        "结果更加精确",
+        "适用于所有类型的分布",
+        "计算更简单",
+        "对异常值更加鲁棒"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "分箱法(Binning)的主要作用是（ ）",
+      "answer": "平滑数据，减少噪声影响",
+      "options": [
+        "生成更多样本",
+        "增加特征维度",
+        "平滑数据，减少噪声影响",
+        "提高模型复杂度"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "数据集成时，冗余属性的检测方法通常使用（ ）",
+      "answer": "相关性分析",
+      "options": [
+        "相关性分析",
+        "分类树",
+        "主成分分析",
+        "聚类分析"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "关于标签编码(Label Encoding)，以下说法正确的是（ ）",
+      "answer": "会给类别变量分配数值，但可能引入虚假的大小关系",
+      "options": [
+        "等价于独热编码",
+        "会给类别变量分配数值，但可能引入虚假的大小关系",
+        "会大幅增加特征数量",
+        "只能在二分类问题中使用"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "数据变换中的'小数定标规范化'使用的方法是（ ）",
+      "answer": "移动小数点位置，使所有值落在[-1,1]",
+      "options": [
+        "减去均值除以标准差",
+        "取对数",
+        "除以最大值",
+        "移动小数点位置，使所有值落在[-1,1]"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "以下哪种不属于处理缺失值的合理方法（ ）",
+      "answer": "将所有缺失值统一填充为0",
+      "options": [
+        "将所有缺失值统一填充为0",
+        "用均值/中位数填充",
+        "删除含缺失值的记录",
+        "用机器学习模型预测缺失值"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "将不同量纲的数据转换到同一尺度下，消除量纲影响的过程称为数据（ ）",
+      "answer": "标准化",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "用当前数据集中最常见取值来填补缺失值的方法称为（ ）填充",
+      "answer": "众数",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Min-Max归一化的公式为：x' = (x-min)/(max-min)，映射到区间（ ）",
+      "answer": "[0,1]",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "数据清洗中，检测和处理数据中错误或不一致的过程称为数据（ ）",
+      "answer": "清洗",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "当数据集类别极度不均衡时，可使用过采样（如SMOTE）或（ ）方法处理",
+      "answer": "欠采样",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "在小数定标规范化中，每个值都除以10的某次幂，这个幂由数据的（ ）决定",
+      "answer": "最大绝对值",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "将连续属性离散化的常用方法有等宽离散化、等频离散化和（ ）离散化",
+      "answer": "基于聚类",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "数据规约的两大策略是维规约和（ ）规约",
+      "answer": "数量",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "将文本数据转换时，通过分词后将词语转为数值ID的过程称为（ ）",
+      "answer": "文本向量化",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "利用回归模型预测缺失值时，用完整数据作为（ ）集进行训练",
+      "answer": "训练",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "简述数据清洗的主要步骤和每个步骤的目的。",
+      "answer": "1)缺失值处理：保证数据完整性；2)异常值检测与处理：消除噪声影响；3)不一致数据纠正：统一数据格式和语义；4)重复数据删除：避免重复记录影响分析结果。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "process",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是特征缩放？为什么在K-means和KNN等算法中需要特征缩放？",
+      "answer": "特征缩放是将不同量纲的特征变换到同一尺度（如归一化或标准化）。K-means和KNN等基于距离的算法中，如果特征量纲不同，量级大的特征会主导距离计算，导致模型偏向某些特征而忽略其他特征。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "reason",
+      "difficulty": "hard"
+    },
+    {
+      "question": "简述等宽离散化和等频离散化的区别及其适用场景。",
+      "answer": "等宽离散化：将值域均匀划分为K个等宽区间，简单但受异常值影响大。等频离散化：每个区间包含相同数量的样本，对异常值鲁棒但计算量稍大。等宽适用于均匀分布数据，等频适用于有偏分布数据。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "数据集成时常见的冲突有哪些？如何处理？",
+      "answer": "1)命名冲突：同一实体不同名称（使用元数据匹配解决）；2)结构冲突：同一属性不同数据类型（统一格式转换）；3)值冲突：同一实体属性值不同（根据数据新鲜度或可信度选择）；4)冗余冲突：可推导出的属性（相关性分析后去除）。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "enumeration",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是SMOTE算法？它在处理不平衡数据时如何工作？",
+      "answer": "SMOTE（合成少数类过采样技术）通过在少数类样本之间进行线性插值生成新的合成样本。具体步骤：对每个少数类样本，找到其K个同类近邻，随机选择一个近邻，在两者连线上随机取一点作为新样本。这种方法比简单的复制少数类样本更有效。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "数据变换有哪些常用方法？各适用于什么场景？",
+      "answer": "1)归一化：Min-Max缩放，适合需要固定区间[0,1]的场景；2)标准化：Z-score，适合数据近似正态分布且需要保持异常值信息；3)对数变换：log(x+1)，适合右偏分布；4)Box-Cox变换：使数据更接近正态分布；5)小数定标：适合需要落在[-1,1]区间的场景。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "enumeration",
+      "difficulty": "medium"
+    },
+    {
+      "question": "为什么说'数据清洗往往占据数据挖掘项目80%的工作量'？",
+      "answer": "数据从多种渠道采集而来，通常存在：格式不一致、缺失值、异常值、重复记录、编码错误等问题。如果不充分清洗，后续模型可能学到错误模式（Garbage In, Garbage Out）。清洗过程需要大量的领域知识、人工判断和反复迭代。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "reason",
+      "difficulty": "easy"
+    },
+    {
+      "question": "简述对数变换(log transformation)的作用和适用条件。",
+      "answer": "对数变换通过y=log(x+1)将右偏（正偏态）分布的数据转换为近似对称分布。适用于数值均为正、取值范围跨越多个数量级的数据（如收入、价格），可以使大值被压缩，减小方差差异。不适用于零值和负值多的数据。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是多重插补(Multiple Imputation)？相比简单均值填充有什么优势？",
+      "answer": "多重插补不是用单一值填补缺失值，而是生成多个可能的填充值（通常基于回归或其他模型），得到多个完整数据集，分别分析后合并结果。优势：反映了缺失值的不确定性，避免低估方差，结果更可靠。缺点：计算复杂度高。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "举例说明数据清理中发现不一致数据时如何处理。",
+      "answer": "例如日期字段中同时存在'2024/01/15'和'2024-01-15'两种格式：1)统一为YYYY-MM-DD格式；2)通过脚本正则表达式批量替换；3)对于无法自动纠正的（如'20241301'），标记后人工判断。类似地，单位不统一（如米vs厘米）则统一乘以转换因子。",
+      "source": "数据挖掘助学平台题库",
+      "section": "数据预处理",
+      "type": "example",
+      "difficulty": "medium"
+    },
+    {
+      "question": "关联规则挖掘中，支持度(Support)的定义是（ ）",
+      "answer": "项集在数据集中出现的频率",
+      "options": [
+        "规则的准确程度",
+        "项集在数据集中出现的频率",
+        "规则的可信度",
+        "规则的相关性强度"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "关联规则 X→Y 的置信度(Confidence)计算公式是（ ）",
+      "answer": "P(Y|X) = support(X∪Y) / support(X)",
+      "options": [
+        "P(Y|X) = support(X∪Y) / support(X)",
+        "support(X) / support(Y)",
+        "support(X∪Y)",
+        "support(Y) / support(X)"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "提升度(Lift)大于1表示（ ）",
+      "answer": "X和Y正相关，同时出现的概率高于随机期望",
+      "options": [
+        "X和Y互斥",
+        "X和Y负相关",
+        "X和Y独立",
+        "X和Y正相关，同时出现的概率高于随机期望"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Apriori算法的核心思想是（ ）",
+      "answer": "频繁项集的所有非空子集也必须是频繁的",
+      "options": [
+        "先聚类再找关联规则",
+        "频繁项集的所有非空子集也必须是频繁的",
+        "用神经网络提取关联规则",
+        "先找到最小支持度的项集"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "FP-Growth算法相比Apriori算法的主要优势是（ ）",
+      "answer": "不需要重复扫描数据库生成候选项集",
+      "options": [
+        "不需要重复扫描数据库生成候选项集",
+        "不需要设定最小支持度",
+        "可以处理连续数据",
+        "可以发现负关联规则"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "'啤酒和尿布'的经典案例说明了什么（ ）",
+      "answer": "看似不相关的商品间可能存在有意义的关联",
+      "options": [
+        "所有商品都有关联",
+        "看似不相关的商品间可能存在有意义的关联",
+        "关联规则挖掘毫无意义",
+        "只能挖掘热门商品的关联"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "如果提升度(Lift)等于1，说明X和Y之间（ ）",
+      "answer": "相互独立，同时出现的概率等于随机期望",
+      "options": [
+        "强负相关",
+        "相互独立，同时出现的概率等于随机期望",
+        "一定是频繁项集",
+        "强正相关"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "关联规则X→Y和Y→X的区别在于（ ）",
+      "answer": "两者的置信度通常不同",
+      "options": [
+        "两者的置信度通常不同",
+        "完全等价",
+        "两者的支持度不同",
+        "两者的提升度一定不同"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "FP-Tree中，'条件模式基(Conditional Pattern Base)'是指（ ）",
+      "answer": "以某个元素为后缀的路径集合",
+      "options": [
+        "整棵树的所有路径",
+        "仅根节点的路径",
+        "以某个元素为后缀的路径集合",
+        "最长路径"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Apriori算法的瓶颈主要在于（ ）",
+      "answer": "候选1-项集到频繁项集的数量爆炸和反复扫描数据库",
+      "options": [
+        "候选1-项集到频繁项集的数量爆炸和反复扫描数据库",
+        "无法处理数值型数据",
+        "不适用于零售场景",
+        "只能找到长度为2的规则"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "一项项的集合称为项集，包含k个项的项集称为（ ）",
+      "answer": "k-项集",
+      "options": [
+        "闭合项集",
+        "最大项集",
+        "k-项集",
+        "频繁项集"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "在关联分析中，'负关联规则'指的是（ ）",
+      "answer": "X的出现导致Y不出现",
+      "options": [
+        "置信度低于50%",
+        "支持度低于阈值",
+        "规则不成立",
+        "X的出现导致Y不出现"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "Eclat算法与Apriori算法的主要不同点是（ ）",
+      "answer": "Eclat使用垂直数据格式，通过交集运算快速计算支持度",
+      "options": [
+        "Eclat是聚类算法",
+        "Eclat使用垂直数据格式，通过交集运算快速计算支持度",
+        "Eclat不使用支持度阈值",
+        "Eclat只能处理连续数据"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "置信度为100%的关联规则说明（ ）",
+      "answer": "X出现时Y必然出现",
+      "options": [
+        "提升度一定大于2",
+        "X出现时Y必然出现",
+        "X和Y完全相同",
+        "规则一定是有效的"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Apriori算法利用频繁项集的（ ）性质来减少候选项集数量",
+      "answer": "先验",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "衡量关联规则可信度的指标是（ ），衡量其普遍性的指标是支持度",
+      "answer": "置信度",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "FP-Growth算法使用（ ）数据结构来压缩存储数据库",
+      "answer": "FP树",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "关联规则的提升度(Lift) = 置信度 / （ ）",
+      "answer": "后件支持度",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "在关联规则中，支持度太低会使规则缺乏（ ），置信度过低则缺乏可靠性",
+      "answer": "代表性",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "在FP-Growth中，挖掘过程是从FP-Tree的（ ）向根节点方向进行的",
+      "answer": "叶子节点",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "如果一个项集的频率不低于最小支持度阈值，则称其为（ ）项集",
+      "answer": "频繁",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "关联规则的五个经典评价指标是：支持度、置信度、提升度、（ ）和确信度",
+      "answer": "杠杆率",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "比较Apriori算法和FP-Growth算法的优缺点。",
+      "answer": "Apriori算法：优点—简单直观，易于实现；缺点—每轮需扫描数据库，产生大量候选项集，I/O开销大。FP-Growth算法：优点—只需两次扫描数据库，不产生候选项集，效率高；缺点—需要构建FP-Tree，内存消耗较大，实现复杂。",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是频繁项集？最小支持度阈值的作用是什么？",
+      "answer": "频繁项集是支持度不小于最小支持度阈值的项集。最小支持度阈值用于过滤掉出现频率过低的项集，避免产生大量无意义的规则，同时控制计算复杂度。",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "definition",
+      "difficulty": "easy"
+    },
+    {
+      "question": "关联规则有哪些主要的评估指标？各自衡量什么？",
+      "answer": "1)支持度：规则的普遍程度；2)置信度：规则的可靠程度；3)提升度：规则的相关性强度（>1正相关，=1独立，<1负相关）；4)杠杆率：规则的实际概率与独立假设概率之差；5)确信度：衡量规则的方向性和可信度。",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "enumeration",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是闭合频繁项集和最大频繁项集？",
+      "answer": "闭合频繁项集：不存在与该频繁项集支持度相同且为其真超集的项集。最大频繁项集：不存在为该频繁项集真超集的频繁项集。所有最大频繁项集都是闭合的，但闭合频繁项集不一定是最大的。",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "事务数据库中: T1={A,B,C}, T2={A,C}, T3={A,D}, T4={B,E}。设min_sup=50%，找出所有频繁项集。",
+      "answer": "支持度计数：{A}=3(75%), {B}=2(50%), {C}=2(50%), {D}=1(25%), {E}=1(25%)。频繁1-项集：{A},{B},{C}。候选2-项集：{A,B}支持度1次(<50%)，{A,C}支持度2次(50%)，{B,C}支持度1次(<50%)。频繁2-项集：{A,C}。最终频繁项集：{A},{B},{C},{A,C}。",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "example",
+      "difficulty": "hard"
+    },
+    {
+      "question": "为什么在关联规则中不能只用置信度来评价规则优劣？",
+      "answer": "高置信度可能因为后件本身就很常见（如'牛奶→面包'置信度100%，但面包可能本身支持度就很高）。提升度弥补了这一缺陷：同时考虑了前件对后件概率的提升。如果后件本身概率就是100%，那么任何前件都有100%置信度，但提升度仅为1，说明没有实际关联价值。",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "reason",
+      "difficulty": "medium"
+    },
+    {
+      "question": "如何为关联规则挖掘设定合适的最小支持度和最小置信度？",
+      "answer": "最小支持度的设定需要根据：数据集大小（大数据集可设置较低）、业务需求（是否希望捕获稀有关联），通常从高到低逐步调参。最小置信度根据业务对规则准确性的要求来设定，零售业通常70%-90%，过高会产生太少规则。建议多次试验找到合适的阈值。",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "method",
+      "difficulty": "medium"
+    },
+    {
+      "question": "FP-Growth算法中构建FP-Tree的具体步骤是什么？",
+      "answer": "步骤1：第一遍扫描数据库，统计每个1-项集的支持度计数，丢弃非频繁项，按支持度降序排列频繁项；步骤2：创建根节点和头表；步骤3：第二遍扫描数据库，对每条事务按频繁项顺序过滤排序后，从根节点递归插入FP-Tree，共享公共前缀路径，更新节点计数。",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "process",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是关联规则中的Apriori性质？请解释其证明逻辑。",
+      "answer": "Apriori性质：频繁项集的所有子集也必然是频繁的（其逆否命题：如果一个项集的任一子集非频繁，则该项集也非频繁）。证明：设X的子集Y不是频繁的，即support(Y)<min_sup。由于Y⊆X，包含X的事务必然包含Y，所以support(X)≤support(Y)<min_sup，即X不频繁。",
+      "source": "数据挖掘助学平台题库",
+      "section": "关联分析",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "决策树算法中，ID3使用什么标准来选择分裂属性（ ）",
+      "answer": "信息增益",
+      "options": [
+        "均方误差",
+        "基尼指数",
+        "信息增益率",
+        "信息增益"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "C4.5相比ID3的主要改进是使用（ ）作为分裂标准",
+      "answer": "信息增益率",
+      "options": [
+        "基尼指数",
+        "信息增益",
+        "卡方统计量",
+        "信息增益率"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "支持向量机(SVM)中，'支持向量'指的是（ ）",
+      "answer": "距离分类超平面最近的那些训练样本",
+      "options": [
+        "距离分类超平面最近的那些训练样本",
+        "模型中的所有参数",
+        "样本的权重向量",
+        "所有训练样本"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "朴素贝叶斯分类器的'朴素'假设是指（ ）",
+      "answer": "各特征之间相互条件独立",
+      "options": [
+        "类别先验概率相等",
+        "数据服从正态分布",
+        "样本之间相互独立",
+        "各特征之间相互条件独立"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "KNN算法中，K值选择过小会导致（ ）",
+      "answer": "模型对噪声敏感，容易过拟合",
+      "options": [
+        "模型对噪声敏感，容易过拟合",
+        "模型过于简单",
+        "计算速度变快",
+        "决策边界更平滑"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "随机森林的'随机性'主要体现在（ ）",
+      "answer": "样本随机抽样和特征随机选择两个方面",
+      "options": [
+        "随机初始化模型参数",
+        "只随机选择特征",
+        "只随机抽样样本",
+        "样本随机抽样和特征随机选择两个方面"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "XGBoost相比传统GBDT的主要优势不包括（ ）",
+      "answer": "不需要做特征归一化",
+      "options": [
+        "引入正则化防止过拟合",
+        "不需要做特征归一化",
+        "对缺失值有自动处理机制",
+        "支持并行计算"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "下面哪种集成学习方法中基学习器是串行生成的（ ）",
+      "answer": "Boosting",
+      "options": [
+        "Voting",
+        "Boosting",
+        "Stacking",
+        "Bagging"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "基尼指数(Gini Index)的取值范围是（ ）",
+      "answer": "[0, 1]",
+      "options": [
+        "[0, 1]",
+        "(-∞, +∞)",
+        "[0, +∞)",
+        "[-1, 1]"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "信息增益偏向于选择（ ）的特征",
+      "answer": "取值数目较多",
+      "options": [
+        "取值数目较多",
+        "连续型",
+        "与标签相关性强的",
+        "取值数目较少"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Bagging和Boosting的本质区别是（ ）",
+      "answer": "Bagging并行训练独立模型，Boosting串行训练依赖前序模型的误差",
+      "options": [
+        "Bagging只能用于分类，Boosting只能用于回归",
+        "两者完全相同只是名字不同",
+        "Bagging比Boosting更强大",
+        "Bagging并行训练独立模型，Boosting串行训练依赖前序模型的误差"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "SVM中核函数的作用是（ ）",
+      "answer": "将低维数据隐式映射到高维空间，使非线性问题变得线性可分",
+      "options": [
+        "自动选择特征",
+        "加速计算",
+        "将低维数据隐式映射到高维空间，使非线性问题变得线性可分",
+        "减少内存使用"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "决策树剪枝的目的是（ ）",
+      "answer": "防止过拟合，提高模型泛化能力",
+      "options": [
+        "增加树的深度",
+        "增加叶子节点数",
+        "减少计算时间",
+        "防止过拟合，提高模型泛化能力"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "以下关于CART决策树的说法正确的是（ ）",
+      "answer": "CART生成的是二叉树，可用于分类和回归",
+      "options": [
+        "只能做二分类",
+        "CART使用信息增益率做分裂标准",
+        "CART生成的是二叉树，可用于分类和回归",
+        "CART不需要剪枝"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "关于Adaboost算法，以下说法正确的是（ ）",
+      "answer": "Adaboost通过调整样本权重，让后续弱分类器关注被前序分类器分错的样本",
+      "options": [
+        "是并行算法",
+        "Adaboost通过调整样本权重，让后续弱分类器关注被前序分类器分错的样本",
+        "对噪声数据有天然抗性",
+        "所有样本始终权重相等"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "决策树中，用来度量样本集合纯度的常用指标有信息熵和（ ）",
+      "answer": "基尼指数",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "SVM中引入（ ）函数可以将低维线性不可分的数据映射到高维空间",
+      "answer": "核",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "朴素贝叶斯基于（ ）定理",
+      "answer": "贝叶斯",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "当一个特征的取值很多时，ID3使用的（ ）指标会产生选择偏差",
+      "answer": "信息增益",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "随机森林通过多数投票（分类）或（ ）（回归）来确定最终结果",
+      "answer": "平均",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "软间隔SVM引入了（ ）参数C，用来平衡间隔最大化和分类误差",
+      "answer": "惩罚",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "在KNN中，常用的距离度量有欧氏距离、（ ）距离和闵可夫斯基距离",
+      "answer": "曼哈顿",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "集成学习中的Voting（投票）策略分为硬投票和（ ）投票",
+      "answer": "软",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "GBDT（梯度提升决策树）使用（ ）下降来迭代优化损失函数",
+      "answer": "梯度",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "预剪枝(Pre-pruning)在决策树（ ）过程中提前停止分裂",
+      "answer": "构建",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "解释过拟合和欠拟合的概念，并各给出两种解决方法。",
+      "answer": "过拟合：模型在训练集上表现很好但在测试集上表现差。解决方法：增加训练数据、正则化(L1/L2)、简化模型结构、早停法。欠拟合：模型在训练集上就表现差。解决方法：增加模型复杂度、增加特征、减少正则化。",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "简述随机森林的工作原理及其为什么能有效防止过拟合。",
+      "answer": "随机森林通过Bootstrap抽样构建多个决策树，每个树在随机选取的特征子集上训练，最终通过投票（分类）或平均（回归）得到结果。防止过拟合的原因：1)Bagging平均降低了方差；2)随机特征选择增加了树之间的多样性，避免所有树学到相同的噪声模式。",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "简述朴素贝叶斯分类器的工作原理及其优缺点。",
+      "answer": "朴素贝叶斯基于贝叶斯定理，对所有特征作条件独立的假设，通过训练集中各特征的条件概率分布和类别先验概率，预测所属后验概率最大的类别。优点：小样本下表现好、计算速度快、可解释性强；缺点：特征独立假设在现实中常不成立。",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "SVM中'硬间隔'和'软间隔'的区别是什么？什么时候用软间隔？",
+      "answer": "硬间隔要求所有样本必须正确分类且在间隔边界外侧，不允许任何错误。软间隔引入松弛变量和惩罚参数C，允许一定程度的分类错误和间隔内样本。当数据不完全线性可分（包含噪声或异常点）时，软间隔更实用，避免过拟合和无法求解。",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "梯度提升(Gradient Boosting)的核心思想是什么？",
+      "answer": "梯度提升的核心思想是：每一轮迭代，在当前模型的基础上，训练一个新的弱学习器去拟合前一轮的残差（预测值与真实值之差），然后将其以一定步长加入当前模型。通过梯度下降的思想，每次向损失函数减小的方向前进。",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是XGBoost？它与传统GBDT有什么区别？",
+      "answer": "XGBoost是GBDT的优化实现。区别：1)使用二阶导数（泰勒展开）优化更精确；2)显式加入正则化项控制模型复杂度；3)支持列抽样防止过拟合；4)可自动处理缺失值；5)支持并行化特征计算；6)内置交叉验证。",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "比较Bagging和Boosting在方差/偏差方面的差异。",
+      "answer": "Bagging主要降低方差（通过取平均），对高方差低偏差的模型（如决策树）效果好。Boosting主要降低偏差（通过串行逐步减少残差），对低方差高偏差的简单模型效果好。Boosting也更可能过拟合，需要限制迭代次数。",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "决策树中的信息增益、信息增益率和基尼指数分别如何计算？",
+      "answer": "信息增益 = 划分前的熵 - 加权划分后的熵（ID3）。信息增益率 = 信息增益 / 分裂信息量（C4.5，惩罚多值属性）。基尼指数 = 1 - ∑(p_i)²，衡量节点的不纯度，越小越纯（CART）。CART选择使拆分后基尼指数加权和最小的特征进行划分。",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "KNN中K值如何选择？K值太小和太大各有什么问题？",
+      "answer": "K值选择通常通过交叉验证确定。K值太小：模型复杂，决策边界不平滑，对噪声敏感，容易过拟合。K值太大：模型过于简单，决策边界过于平滑，容易欠拟合，远处的点也会影响预测。通常K取训练样本量平方根附近，且为奇数以避免平票。",
+      "source": "数据挖掘助学平台题库",
+      "section": "分类与预测",
+      "type": "method",
+      "difficulty": "medium"
+    },
+    {
+      "question": "K-means算法的第一步是（ ）",
+      "answer": "随机选择K个初始聚类中心",
+      "options": [
+        "随机选择K个初始聚类中心",
+        "更新聚类中心",
+        "分配样本到最近中心",
+        "计算样本间距离"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "K-means算法中K值的选择可以通过什么方法辅助确定（ ）",
+      "answer": "肘部法则(Elbow Method)",
+      "options": [
+        "PCA",
+        "交叉验证",
+        "梯度下降",
+        "肘部法则(Elbow Method)"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "DBSCAN算法相比K-means的主要优势是（ ）",
+      "answer": "可以发现任意形状的簇并自动识别噪声点",
+      "options": [
+        "可以发现任意形状的簇并自动识别噪声点",
+        "不需要设置参数",
+        "更适合高维数据",
+        "速度更快"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "DBSCAN算法的两个核心参数是（ ）",
+      "answer": "邻域半径ε和最小样本数MinPts",
+      "options": [
+        "学习率和正则化系数",
+        "邻域半径ε和最小样本数MinPts",
+        "K值和距离度量",
+        "聚类数和迭代次数"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "层次聚类中，'单链接(Single Linkage)'使用什么距离度量簇间距离（ ）",
+      "answer": "两个簇中最近的两个样本之间的距离",
+      "options": [
+        "两个簇中最远的两个样本之间的距离",
+        "两个簇中所有样本对的平均距离",
+        "两个簇中心的距离",
+        "两个簇中最近的两个样本之间的距离"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "以下哪种情况不适合使用K-means聚类（ ）",
+      "answer": "数据分布呈环形或月牙形等非球形",
+      "options": [
+        "数据量非常大",
+        "数据分布接近球形",
+        "已知聚类数量K",
+        "数据分布呈环形或月牙形等非球形"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "DBSCAN算法中，核心点(Core Point)的定义是（ ）",
+      "answer": "在其ε邻域内至少包含MinPts个样本的点",
+      "options": [
+        "距离聚类中心最近的点",
+        "离群点",
+        "在其ε邻域内至少包含MinPts个样本的点",
+        "在任何簇中的点"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "层次聚类中，'全链接(Complete Linkage)'的簇间距离定义为（ ）",
+      "answer": "两个簇中最远的两个样本之间的距离",
+      "options": [
+        "两个簇中最近的样本间的距离",
+        "两个簇中最远的两个样本之间的距离",
+        "两个簇中心的距离",
+        "所有样本对距离的均值"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "凝聚式层次聚类(Agglomerative)的初始状态是（ ）",
+      "answer": "每个样本自成一簇",
+      "options": [
+        "每个样本自成一簇",
+        "随机K个簇",
+        "所有样本在一个簇中",
+        "全为噪声"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "K-means++相对于标准K-means的改进在于（ ）",
+      "answer": "以概率按距离选择初始中心，使其尽可能分散",
+      "options": [
+        "自动选择K值",
+        "以概率按距离选择初始中心，使其尽可能分散",
+        "使用非线性距离度量",
+        "使用中位数代替均值"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "对于比例型数据，最常见的距离度量是（ ）",
+      "answer": "欧氏距离",
+      "options": [
+        "欧氏距离",
+        "编辑距离",
+        "余弦相似度",
+        "汉明距离"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "K-medoids（PAM）算法与K-means的主要区别是（ ）",
+      "answer": "使用实际数据点作为聚类中心，对异常值更鲁棒",
+      "options": [
+        "速度更快",
+        "使用实际数据点作为聚类中心，对异常值更鲁棒",
+        "自动确定K值",
+        "不需要距离度量"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "轮廓系数的取值范围是（ ）",
+      "answer": "[-1, 1]",
+      "options": [
+        "(-∞, +∞)",
+        "[-1, 1]",
+        "[0, 100]",
+        "[0, 1]"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "高斯混合模型与K-means的核心区别是（ ）",
+      "answer": "高斯混合模型是软聚类，给出样本属于各簇的概率",
+      "options": [
+        "高斯混合模型不需要预设簇数",
+        "高斯混合模型只能处理二维数据",
+        "高斯混合模型速度更快",
+        "高斯混合模型是软聚类，给出样本属于各簇的概率"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "K-means算法中，每个样本被分配到距离最近的聚类中心，这里通常使用（ ）距离",
+      "answer": "欧氏",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "衡量聚类效果的内部指标中，（ ）综合考虑了簇内紧密度和簇间分离度",
+      "answer": "轮廓系数",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "K-means中，判断算法收敛的标准是聚类中心位置不再（ ）",
+      "answer": "变化",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "DBSCAN将数据点分为三类：核心点、边界点和（ ）",
+      "answer": "噪声点",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "层次聚类的两种策略是凝聚式和（ ）式",
+      "answer": "分裂",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "聚类分析中，（ ）距离适用于文本数据等高维稀疏数据的相似度度量",
+      "answer": "余弦",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "肘部法则通过观察SSE（误差平方和）随K增加的（ ）来确定最佳K值",
+      "answer": "下降速率",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "K-means++算法选择初始中心点的原则是让各中心点之间尽可能（ ）",
+      "answer": "远离",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "DBSCAN对参数ε敏感，实际应用时常使用（ ）图来选择合适的ε值",
+      "answer": "K距离",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "比较K-means和DBSCAN的适用场景和局限性。",
+      "answer": "K-means：适用于簇呈球形分布、已知K值、数据量大的场景；局限—需预设K值、对初始中心敏感、只适用于凸形簇、对噪声敏感。DBSCAN：适用于任意形状簇、含噪声数据、不需要预设簇数；局限—对参数ε和MinPts敏感、密度不均匀时效果差、高维数据效果不好。",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是聚类评估？内部指标和外部指标有什么区别？",
+      "answer": "聚类评估是衡量聚类结果质量的方法。内部指标（如轮廓系数、DBI）仅基于数据本身的分布特性来评估，不需要真实标签。外部指标（如ARI、NMI）需要与真实标签对比来评估聚类质量。",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "definition",
+      "difficulty": "medium"
+    },
+    {
+      "question": "K-means聚类算法的主要步骤是什么？有哪些优缺点？",
+      "answer": "步骤：1)随机初始化K个中心；2)将每个样本分配到最近的中心；3)重新计算每个簇的中心（均值）；4)重复2-3直到收敛或达到最大迭代次数。优点：简单快速，可扩展性好；缺点：需预设K、对初始值敏感导致局部最优、仅适用于球形簇、对噪声敏感。",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "process",
+      "difficulty": "medium"
+    },
+    {
+      "question": "聚类分析和分类有什么区别？聚类属于监督学习还是无监督学习？",
+      "answer": "聚类是将数据分为若干组（簇），使得组内相似度大、组间相似度小，属于无监督学习（不需要标签）。分类是根据已有的标注数据训练模型来预测新样本的类别，属于监督学习（需要标签）。聚类常用于探索性分析，分类用于预测。",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "comparison",
+      "difficulty": "easy"
+    },
+    {
+      "question": "层次聚类的单链接、全链接和平均链接策略各有什么特点？",
+      "answer": "单链接：簇间距离取最近样本距离，会形成链状簇，对噪声敏感。全链接：簇间距离取最远样本距离，倾向于产生紧凑的球形簇。平均链接：簇间距离取所有样本对平均距离，是单链接和全链接的折中方案，较为稳健。",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "为什么K-means算法对初始聚类中心敏感？如何缓解？",
+      "answer": "K-means的目标函数是非凸的，存在多个局部最优解，不同的初始中心可能导致算法收敛到不同的局部最优。缓解方法：1)使用K-means++初始化（概率按距离选取分散中心）；2)多次运行取最优结果；3)先用层次聚类确定初始中心；4)使用Canopy算法预处理。",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "reason",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是轮廓系数(Silhouette Coefficient)？如何用它评估聚类效果？",
+      "answer": "轮廓系数综合了凝聚度（样本与同簇其他样本的平均距离a）和分离度（样本与最近邻簇样本的平均距离b）。计算公式：s=(b-a)/max(a,b)，取值[-1,1]。s接近1表示聚类效果好，接近0表示样本在簇边界，接近-1表示样本可能分错了簇。",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "DBSCAN算法中如何识别噪声点？",
+      "answer": "在DBSCAN中，如果某个点在ε邻域内的邻居数少于MinPts，且它也不是任何核心点的边界点（即不在任何核心点的ε邻域内），则该点被标记为噪声点。核心点形成簇，边界点被分配到其所属核心点的簇中，噪声点不属于任何簇。",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是聚类中的'簇内误差平方和(SSE)'？为什么肘部法则能帮助选择K？",
+      "answer": "SSE是所有样本到其聚类中心的距离平方和，即簇内紧密度度量。肘部法则：随K增加，SSE会自然下降。当K超过真实聚类数后，SSE下降速率明显变缓，在SSE-K曲线上形成'肘部'拐点，拐点对应的K即为最佳选择。",
+      "source": "数据挖掘助学平台题库",
+      "section": "聚类分析",
+      "type": "method",
+      "difficulty": "medium"
+    },
+    {
+      "question": "PCA（主成分分析）的主要目的是（ ）",
+      "answer": "降维并保留尽可能多的数据方差",
+      "options": [
+        "降维并保留尽可能多的数据方差",
+        "对数据做聚类",
+        "增加特征数量",
+        "分类数据"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "特征选择的三种主要方法是（ ）",
+      "answer": "过滤式、包裹式、嵌入式",
+      "options": [
+        "归一化、标准化、正则化",
+        "PCA、LDA、t-SNE",
+        "训练、验证、测试",
+        "过滤式、包裹式、嵌入式"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "以下哪种特征选择方法使用了模型自身的特征重要性（ ）",
+      "answer": "嵌入式方法",
+      "options": [
+        "PCA方法",
+        "过滤式方法",
+        "包裹式方法",
+        "嵌入式方法"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "PCA选择保留多少主成分时，通常看（ ）",
+      "answer": "累积方差解释率达到一定阈值（如85%-95%）",
+      "options": [
+        "累积方差解释率达到一定阈值（如85%-95%）",
+        "样本数量",
+        "运行时间",
+        "数据有多少维"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "t-SNE和PCA的主要区别是（ ）",
+      "answer": "t-SNE是非线性降维，更适合可视化但不可用于新数据的直接投影",
+      "options": [
+        "t-SNE只能降到2维",
+        "t-SNE不需要计算协方差矩阵",
+        "t-SNE是非线性降维，更适合可视化但不可用于新数据的直接投影",
+        "t-SNE速度更快"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "方差过滤法（Variance Threshold）适合用于（ ）",
+      "answer": "去除变化很小的特征",
+      "options": [
+        "目标编码",
+        "去除变化很小的特征",
+        "填补缺失值",
+        "特征组合"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "以下关于PCA的说法错误的是（ ）",
+      "answer": "PCA假设特征之间相互独立",
+      "options": [
+        "PCA是一种线性降维方法",
+        "PCA通过协方差矩阵的特征分解实现",
+        "PCA假设特征之间相互独立",
+        "PCA对数据的尺度敏感，需提前标准化"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "包裹式特征选择（Wrapper）的代表算法是（ ）",
+      "answer": "递归特征消除(RFE)",
+      "options": [
+        "L1正则化",
+        "方差选择",
+        "卡方检验",
+        "递归特征消除(RFE)"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "L1正则化用于特征选择的原因是（ ）",
+      "answer": "L1正则化能将部分特征的权重压缩为0",
+      "options": [
+        "L1正则化比L2更好",
+        "L1正则化计算更快",
+        "L1正则化不需要调参",
+        "L1正则化能将部分特征的权重压缩为0"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "以下哪种降维方法是基于线性变换的（ ）",
+      "answer": "PCA和LDA都是",
+      "options": [
+        "t-SNE",
+        "PCA和LDA都是",
+        "UMAP",
+        "LLE"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "过滤式特征选择中的卡方检验适合用于（ ）",
+      "answer": "评估分类问题中类别型特征与标签的相关性",
+      "options": [
+        "评估连续特征间的相关性",
+        "标准化数据",
+        "评估分类问题中类别型特征与标签的相关性",
+        "处理缺失值"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "特征构造中的'特征交叉'指的是（ ）",
+      "answer": "将两个或多个特征组合成新的复合特征",
+      "options": [
+        "复制特征",
+        "标准化特征",
+        "删除无用特征",
+        "将两个或多个特征组合成新的复合特征"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "关于多层感知器中的特征学习，以下说法正确的是（ ）",
+      "answer": "深度学习可自动学习层次化的特征表示",
+      "options": [
+        "深度学习的特征不可解释",
+        "深度学习与特征无关",
+        "深度学习不需要任何特征工程",
+        "深度学习可自动学习层次化的特征表示"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "互信息(Mutual Information)在特征选择中的优点是（ ）",
+      "answer": "可以捕获特征和目标之间的非线性关系",
+      "options": [
+        "可以捕获特征和目标之间的非线性关系",
+        "总是选择最少特征",
+        "计算速度最快",
+        "不需要任何阈值"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "将类别型变量转换为数值型变量的常用方法有标签编码和（ ）",
+      "answer": "独热编码",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "在PCA中，第一主成分是数据在（ ）方向上的投影",
+      "answer": "方差最大",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "L1正则化又称（ ），可以将不重要的特征系数压缩为0",
+      "answer": "Lasso回归",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "皮尔逊（Pearson）相关系数用于衡量两个（ ）变量之间的线性相关程度",
+      "answer": "连续",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "PCA的数学基础是对数据（ ）矩阵进行特征值分解",
+      "answer": "协方差",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "特征工程中，对数变换属于（ ）变换的一种，用于处理右偏分布",
+      "answer": "幂",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "在特征选择中，过滤式方法使用（ ）来评估每个特征的重要性",
+      "answer": "统计量",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "PCA降维后的主成分之间是（ ）的（线性无关）",
+      "answer": "正交",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "特征选择中过滤式方法、包裹式方法和嵌入式方法各自的优缺点是什么？",
+      "answer": "过滤式：速度快、独立于模型，但可能选取冗余特征。包裹式：以模型性能为导向效果好，但计算开销大。嵌入式：结合了上述两者的优点，在模型训练中自动选择特征，效率较高。",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "举例说明特征交叉（Feature Crossing）的作用。",
+      "answer": "特征交叉通过组合多个原始特征来生成新的复合特征。例如在推荐系统中将'用户年龄'和'商品类别'交叉，可以捕获'年轻用户偏好电子类商品'这样的非线性关系，帮助线性模型学习到更复杂的模式。",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "example",
+      "difficulty": "hard"
+    },
+    {
+      "question": "PCA的原理是什么？如何解释各主成分的含义？",
+      "answer": "PCA通过线性变换将原始特征投影到方差最大的方向（主成分）。第一主成分保留最多方差，后续主成分在与之前主成分正交的条件下保留剩余方差的最大方向。每个主成分是原始特征的线性组合，系数大小反映各原始特征对该主成分的贡献程度。",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "为什么在做PCA之前需要进行数据标准化？",
+      "answer": "PCA对变量的尺度敏感。如果数据未标准化，取值范围大的特征会在协方差矩阵中占据主导，导致主成分被这些特征'绑架'，即使它们实际并不重要。标准化后各特征均值为0方差为1，每个特征在主成分中的贡献基于其真实相关性而非量纲。",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "reason",
+      "difficulty": "medium"
+    },
+    {
+      "question": "L1正则化和L2正则化在特征选择方面有何不同？",
+      "answer": "L1正则化（Lasso）对权重的惩罚是绝对值之和，优化过程中的几何约束为菱形，导致很多权重在顶点处被压缩为0，天然实现特征选择。L2正则化（Ridge）对权重的惩罚是平方和，约束为圆形，权重向着0方向缩小但通常不会精确为0，不能直接选择特征。",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "递归特征消除(RFE)的工作原理是什么？",
+      "answer": "RFE属于包裹式特征选择方法。步骤：1)用所有特征训练模型并获得特征重要性；2)移除最不重要的特征；3)在剩余特征上重新训练；4)重复2-3直到达到目标特征数量。此方法计算量较大但能获得针对该模型较优的特征子集。",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "process",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是多重共线性？它如何影响模型？在特征工程中如何检测和处理？",
+      "answer": "多重共线性指特征之间存在强线性相关性。影响：回归系数的估计变得不稳定，方差增大，难以解释各特征的独立贡献。检测方法：VIF（方差膨胀因子，VIF>5或10表示严重共线性）、相关性矩阵热图。处理方法：删除高度相关特征之一、PCA降维、正则化（Ridge回归）。",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "reason",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是embedding（嵌入）特征？与传统特征工程有什么区别？",
+      "answer": "Embedding是将高维稀疏的类别特征（如商品ID、用户ID）映射到低维稠密向量空间的方法，向量各维度表示学习到的潜在语义。区别：传统特征工程依赖人工设计和领域知识；embedding通过神经网络自动学习，能捕获传统方法难以表达的复杂关系，常用于深度学习推荐系统。",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "特征工程在整个数据挖掘流程中的重要性体现在哪些方面？",
+      "answer": "1)高质量特征往往比复杂算法更能提升模型性能；2)好的特征可以简化模型复杂度，降低过拟合风险；3)合适的特征变换能暴露数据中的潜在模式；4)特征选择可以减少计算开销和存储需求；5)可解释的特征有助于模型结果的分析和业务应用。",
+      "source": "数据挖掘助学平台题库",
+      "section": "特征工程",
+      "type": "enumeration",
+      "difficulty": "medium"
+    },
+    {
+      "question": "混淆矩阵中，TP代表（ ）",
+      "answer": "实际为正类，预测也为正类",
+      "options": [
+        "实际为正类，预测为负类",
+        "实际为负类，预测为正类",
+        "实际为正类，预测也为正类",
+        "实际为负类，预测也为负类"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "精确率(Precision)的计算公式是（ ）",
+      "answer": "TP/(TP+FP)",
+      "options": [
+        "TP/(TP+FP)",
+        "TP/(TP+TN)",
+        "(TP+TN)/(TP+FP+TN+FN)",
+        "TP/(TP+FN)"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "召回率(Recall)和精确率(Precision)通常呈现（ ）",
+      "answer": "此消彼长的关系",
+      "options": [
+        "没有关系",
+        "此消彼长的关系",
+        "正比关系",
+        "完全相同"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "F1-Score是（ ）的调和平均数",
+      "answer": "精确率和召回率",
+      "options": [
+        "精确率和特异度",
+        "准确率和召回率",
+        "敏感度和特异度",
+        "精确率和召回率"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "ROC曲线的横坐标是（ ）",
+      "answer": "假正率(FPR)",
+      "options": [
+        "准确率",
+        "真正率(TPR)",
+        "精确率",
+        "假正率(FPR)"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "AUC值越接近1表示（ ）",
+      "answer": "分类器性能越好",
+      "options": [
+        "分类器完全错误",
+        "分类器完全随机",
+        "分类器性能越差",
+        "分类器性能越好"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "K折交叉验证中，通常K取值为（ ）",
+      "answer": "5或10",
+      "options": [
+        "等于样本数",
+        "5或10",
+        "2或3",
+        "100或200"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "在极度不均衡的数据集中，以下哪个指标最有参考价值（ ）",
+      "answer": "AUC-ROC",
+      "options": [
+        "准确率(Accuracy)",
+        "训练时间",
+        "特征数量",
+        "AUC-ROC"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "K折交叉验证的主要优点是（ ）",
+      "answer": "更充分利用数据，评估结果更稳健",
+      "options": [
+        "速度更快",
+        "模型更加复杂",
+        "不需要划分数据",
+        "更充分利用数据，评估结果更稳健"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "特异度(Specificity)度量的是（ ）",
+      "answer": "正确预测的负类样本占所有负类样本的比例",
+      "options": [
+        "所有预测正确的比例",
+        "正确预测的正类样本占所有预测为正类的比例",
+        "正确预测的负类样本占所有负类样本的比例",
+        "遗漏的正样本"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "偏差(Bias)衡量的是（ ）",
+      "answer": "模型预测结果与真实值之间的平均偏离程度",
+      "options": [
+        "模型的复杂度",
+        "训练集的大小",
+        "模型预测结果与真实值之间的平均偏离程度",
+        "不同训练集上预测的波动程度"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "PR曲线比ROC曲线更适合评估不平衡数据上的模型，原因是（ ）",
+      "answer": "PR曲线不依赖真负例(TN)的数量",
+      "options": [
+        "PR曲线不依赖真负例(TN)的数量",
+        "PR曲线区分度更高",
+        "PR曲线取值范围更大",
+        "PR曲线计算更简单"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "留一法(LOOCV)的缺点是（ ）",
+      "answer": "计算成本极高，不适合大数据集",
+      "options": [
+        "不能用于回归",
+        "偏差过大",
+        "方差过大",
+        "计算成本极高，不适合大数据集"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "当AUC=0.5时，说明分类器（ ）",
+      "answer": "性能等同于随机猜测",
+      "options": [
+        "性能最差",
+        "性能等同于随机猜测",
+        "一定是逻辑回归",
+        "性能完美"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "在类别不平衡场景下，比准确率更好的评估指标是（ ）和召回率",
+      "answer": "精确率",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "混淆矩阵中，FPR（假正率）的计算公式是FP除以（ ）",
+      "answer": "FP+TN",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "ROC曲线的纵坐标是（ ），也称召回率或敏感度",
+      "answer": "TPR",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "AUC的全称是Area Under the（ ）Curve",
+      "answer": "ROC",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "在模型评估中，将数据集划分为训练集和测试集的方法称为（ ）法",
+      "answer": "留出",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "偏差-方差权衡中，欠拟合主要表现为高（ ）",
+      "answer": "偏差",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "精确率和召回率的Fβ-Score中，β>1表示更关注（ ）",
+      "answer": "召回率",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "多个模型组合评估时，将各折的评估指标取平均计算（ ）和标准差来报告",
+      "answer": "均值",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Macro F1是对各类别的F1值进行（ ）平均",
+      "answer": "算数",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "混淆矩阵的对角线元素代表预测（ ）的样本数",
+      "answer": "正确",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "解释偏差(Bias)和方差(Variance)的权衡关系。",
+      "answer": "偏差反映模型预测与真实值的偏离程度，方差反映模型对不同训练集的敏感度。高偏差（欠拟合）时增加模型复杂度可降低偏差但可能增加方差；高方差（过拟合）时增加数据量或正则化可降低方差但可能增加偏差。",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "在样本极度不均衡的情况下（如正样本仅占1%），应该重点关注什么评估指标？为什么？",
+      "answer": "应重点关注精确率、召回率、F1-Score和AUC-ROC而非准确率。因为即使模型将所有样本预测为负类，准确率仍可达99%，但精确率和召回率能真实反映模型对少数类的识别能力。",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "reason",
+      "difficulty": "medium"
+    },
+    {
+      "question": "K折交叉验证的原理是什么？它的主要优点有哪些？",
+      "answer": "原理：将数据集随机等分为K份，依次取每份作为验证集，其余K-1份作为训练集，重复K次训练和评估，最终取K次结果的均值作为模型性能估计。优点：1)更充分利用数据；2)评估结果更稳定可靠；3)可同时得到评估指标的均值和方差。",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "ROC曲线和PR曲线各适用于什么场景？为什么？",
+      "answer": "ROC曲线适用于正负样本均衡的场景，因为其使用FPR和TPR，不受绝对样本数量的影响。PR曲线适用于不平衡场景，因其直接考虑正类预测情况，对少数类性能变化更敏感。当正类很少时，PR曲线比ROC曲线能更清晰地反映模型的优劣。",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是混淆矩阵？如何从中计算准确率、精确率、召回率和F1-Score？",
+      "answer": "混淆矩阵是N×N的表格（N为类别数），行表示实际类别，列表示预测类别。二分类中：准确率=(TP+TN)/(TP+FP+FN+TN)；精确率=TP/(TP+FP)；召回率=TP/(TP+FN)；F1=2×精确率×召回率/(精确率+召回率)。",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "definition",
+      "difficulty": "easy"
+    },
+    {
+      "question": "比较留出法（Hold-out）和交叉验证法的优劣。",
+      "answer": "留出法：优点—简单快速，易于理解；缺点—评估结果受划分方式影响大，可能高估或低估真实性能。交叉验证法：优点—评估结果稳健可靠，充分利用数据；缺点—计算量大（需训练K次）。留出法适合大数据集和快速实验，交叉验证适合需要可靠估计的场景。",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "为什么不能只根据模型在测试集上的准确率来判断模型的优劣？",
+      "answer": "1)准确率假设各类误分类代价相同，实际中可能不同（如疾病诊断中漏诊比误诊代价高得多）；2)在类别不平衡时准确率有欺骗性（99%负类时，全预测负类就有99%准确率）；3)准确率不能反映模型的稳健性和泛化能力。需结合精确率、召回率、F1、AUC等综合判断。",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "reason",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是过拟合？有哪些检测过拟合的方法？",
+      "answer": "过拟合指模型过度学习训练数据中的噪声和特定模式，导致在训练集表现极好但在新数据上表现差。检测方法：1)训练集和验证集的性能差距显著大；2)学习曲线显示验证集误差在某个epoch后上升；3)模型参数过于复杂；4)交叉验证的方差过大。",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "definition",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是Macro-average和Micro-average？在使用场景上有什么区别？",
+      "answer": "Macro-average先对每个类计算指标（如F1），再求均值，各类权重相等，不受样本量影响，更能反映模型在小类上的表现。Micro-average将所有类的TP/FP等汇总后计算全局指标，受大类样本量影响。类别不均衡时希望关注小类性能用Macro，关注整体性能用Micro。",
+      "source": "数据挖掘助学平台题库",
+      "section": "模型评估",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "TF-IDF中，TF代表（ ）",
+      "answer": "词频（Term Frequency）",
+      "options": [
+        "主题频率（Topic Frequency）",
+        "文档频率（Document Frequency）",
+        "词频（Term Frequency）",
+        "逆文档频率（Inverse DF）"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "TF-IDF中IDF的作用是（ ）",
+      "answer": "降低常见词（如'的'、'是'）的权重",
+      "options": [
+        "降低常见词（如'的'、'是'）的权重",
+        "提高高频词权重",
+        "改变词序",
+        "增加文档长度"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "LDA主题模型是一种（ ）",
+      "answer": "生成式概率模型",
+      "options": [
+        "生成式概率模型",
+        "判别式模型",
+        "分类算法",
+        "聚类算法"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "分词(Tokenization)是文本预处理的第（ ）步",
+      "answer": "第一",
+      "options": [
+        "中间",
+        "第一",
+        "不需要",
+        "最后"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Word2Vec中CBOW模型的核心思想是（ ）",
+      "answer": "用上下文词预测中心词",
+      "options": [
+        "用上下文词预测中心词",
+        "计算TF-IDF值",
+        "直接学习词共现矩阵",
+        "用中心词预测上下文词"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "情感分析(Sentiment Analysis)主要解决的问题是（ ）",
+      "answer": "判断文本表达的情感倾向（正面/负面/中性）",
+      "options": [
+        "将文本翻译为其他语言",
+        "文本分类为不同主题",
+        "提取文本中的实体名称",
+        "判断文本表达的情感倾向（正面/负面/中性）"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "以下哪种方法不属于文本预处理步骤（ ）",
+      "answer": "梯度下降优化",
+      "options": [
+        "去除停用词",
+        "分词",
+        "去除HTML标签",
+        "梯度下降优化"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "余弦相似度(Cosine Similarity)的取值范围是（ ）",
+      "answer": "[0, 1]（非负空间）",
+      "options": [
+        "(-∞, +∞)",
+        "[-1, 1]",
+        "[0, 1]（非负空间）",
+        "[-1, 0]"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Skip-Gram与CBOW的核心区别是（ ）",
+      "answer": "Skip-gram用中心词预测上下文，CBOW用上下文预测中心词",
+      "options": [
+        "Skip-gram不使用神经网络",
+        "Skip-gram只能处理英文",
+        "Skip-gram用中心词预测上下文，CBOW用上下文预测中心词",
+        "两者完全相同"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "N-gram模型中的N表示（ ）",
+      "answer": "连续N个词组成的序列",
+      "options": [
+        "主题数量",
+        "词向量维度",
+        "文档数量",
+        "连续N个词组成的序列"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "在文本分类中，使用词袋模型的局限性是（ ）",
+      "answer": "丢失了词序信息",
+      "options": [
+        "无法使用机器学习",
+        "丢失了词序信息",
+        "特征维度太高",
+        "计算速度太慢"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "LDA模型的两个核心参数是（ ）",
+      "answer": "主题数K和两个狄利克雷先验参数α和β",
+      "options": [
+        "迭代次数和学习率",
+        "窗口大小和向量维度",
+        "隐藏层数和神经元数",
+        "主题数K和两个狄利克雷先验参数α和β"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "关于Word2Vec生成的词向量，正确的说法是（ ）",
+      "answer": "语义相近的词在向量空间中的距离更近",
+      "options": [
+        "每个词有且仅有一个向量表示",
+        "不同语种词汇的向量相同",
+        "语义相近的词在向量空间中的距离更近",
+        "词向量只能用于中文"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "文本分类中，什么是'词袋模型(Bag of Words)'（ ）",
+      "answer": "将文本表示为词汇出现频率的向量，忽略词序",
+      "options": [
+        "将文本表示为词汇出现频率的向量，忽略词序",
+        "使用深度学习模型",
+        "手动选择关键词",
+        "将所有词汇排序后建模"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "GloVe词向量与Word2Vec的主要理论差异在于（ ）",
+      "answer": "GloVe显式利用了全局词-词共现统计信息",
+      "options": [
+        "GloVe显式利用了全局词-词共现统计信息",
+        "GloVe只能处理短文本",
+        "GloVe是纯线性模型",
+        "GloVe不使用神经网络"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "在文本预处理中，移除高频但对语义贡献小的词（如'的'、'了'、'在'）的过程称为（ ）",
+      "answer": "去停用词",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "TF-IDF的全称是（ ）",
+      "answer": "词频-逆文档频率",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "将文本中词汇转换为对应整数ID的过程称为文本（ ）",
+      "answer": "向量化",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "LDA模型中，每个主题被表示为一个关于所有词汇的（ ）分布",
+      "answer": "多项式",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "命名实体识别（NER）的任务是识别文本中的（ ）、组织名、地名等",
+      "answer": "人名",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "余弦相似度通过计算两个向量夹角的（ ）值来衡量相似性",
+      "answer": "余弦",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "在文本处理中，（ ）是指将词语还原为其基本形式或词根的过程",
+      "answer": "词干提取",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Word2Vec中设置（ ）大小决定了考虑目标词前后多少词作为上下文",
+      "answer": "窗口",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "简述TF-IDF的原理，为什么它能有效表示文本特征？",
+      "answer": "TF-IDF由TF（词频）和IDF（逆文档频率）两部分组成。TF衡量词在单个文档中的重要性；IDF衡量词在全部文档中的区分能力——出现文档数越少IDF越大。两者相乘使得对文档有区分力的词获得高权重，常见词获得低权重。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是词向量（Word Embedding）？Word2Vec和TF-IDF表示有何不同？",
+      "answer": "词向量是将词映射到低维稠密向量空间的方法，语义相近的词向量距离也近。Word2Vec生成的词向量是固定维度的稠密向量，能捕获语义关系（如king-man+woman≈queen）。TF-IDF是稀疏高维表示，每个维度对应一个词，无法表达语义相似性。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "文本预处理有哪些关键步骤？每一步的目的是什么？",
+      "answer": "1)文本清洗：去除HTML标签、特殊符号等噪声；2)分词：将连续文本切分成词汇序列；3)去停用词：去除高频无意义词以降低维度；4)词形还原/词干提取：统一不同变体减少词汇表；5)向量化：将文本转化为数值特征供模型使用。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "process",
+      "difficulty": "medium"
+    },
+    {
+      "question": "简述LDA（隐含狄利克雷分配）模型的基本假设和工作原理。",
+      "answer": "LDA假设每篇文档是多个主题的混合，每个主题是词汇的概率分布。生成过程：对每篇文档从狄利克雷分布抽样主题比例；对文档中每个词，先按其主题比例抽样主题，再从该主题的词汇分布抽样词。通过反向推断，从观测到的文档词汇推断隐藏的主题结构。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是词干提取(Stemming)和词形还原(Lemmatization)？二者有什么区别？",
+      "answer": "词干提取是基于规则的粗略方法，简单地去掉词汇后缀（如'running'→'run'），速度快但可能产生非真实词汇。词形还原需要词典和词性分析，将单词还原为正确的词典形式（如'better'→'good'），更加准确但计算量大。词形还原适合需语义精确的场景。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Word2Vec中负采样(Negative Sampling)的作用是什么？",
+      "answer": "Word2Vec的原始softmax分母需要对全部词汇求和，计算量极大。负采样通过只更新少数被采样到的'负样本'（非上下文词）的权重来近似损失函数，将计算复杂度从O(|V|)降低到O(K)（K通常为5-20），极大地加速了训练。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "文本分类中如何处理未登录词(OOV, Out-Of-Vocabulary)问题？",
+      "answer": "1)使用子词模型（如FastText），将词分解为字符级n-gram组合；2)使用BPE等分词算法动态构建词汇表；3)将所有低频词映射为通用的<UNK>标记；4)使用预训练的BERT等模型，对未知词也能利用其上下文表示。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "method",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是情感分析中的方面级情感分析(Aspect-Based Sentiment Analysis)？",
+      "answer": "方面级情感分析不仅识别文本的整体情感倾向，还要识别文本中提到的具体方面（如手机的'摄像头'、'电池'）并分别判断对每个方面的情感。例如'手机拍照很好但电池不耐用'，方面级分析可识别'摄像头→正面'、'电池→负面'。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "definition",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是余弦相似度？为什么它在文本分析中比欧氏距离更常用？",
+      "answer": "余弦相似度衡量两个向量方向的相似程度，计算公式：cosθ = (A·B)/(|A|×|B|)，值域[-1,1]。在文本分析中，文档长度差异大但主题相似的文档，使用余弦相似度不受向量长度（文档长度）影响，只关注方向（词频分布比例），比欧氏距离更合理。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是Transformer模型中的注意力机制？它如何改进了文本表示？",
+      "answer": "注意力机制通过计算每个词与序列中所有其他词的相关性权重，生成融入全局上下文的词表示。自注意力机制使每个词直接关注序列中任意位置的词，解决了RNN的长距离依赖问题。多头注意力从不同角度同时学习多种关系，大幅提升了文本表示的质量。",
+      "source": "数据挖掘助学平台题库",
+      "section": "文本挖掘",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "协同过滤推荐算法的基本思想是（ ）",
+      "answer": "利用相似用户或相似物品的偏好来进行推荐",
+      "options": [
+        "利用相似用户或相似物品的偏好来进行推荐",
+        "随机推荐热门物品",
+        "根据物品属性推荐",
+        "根据用户基本信息推荐"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "基于用户的协同过滤(User-Based CF)的核心步骤是（ ）",
+      "answer": "找到与目标用户兴趣相似的用户群，根据他们对物品的评分来推荐",
+      "options": [
+        "使用深度学习模型",
+        "计算物品间相似度",
+        "提取物品特征",
+        "找到与目标用户兴趣相似的用户群，根据他们对物品的评分来推荐"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "推荐系统的冷启动问题指的是（ ）",
+      "answer": "新用户或新物品缺乏历史数据导致推荐困难",
+      "options": [
+        "新用户或新物品缺乏历史数据导致推荐困难",
+        "推荐结果不够新颖",
+        "系统刚启动时响应慢",
+        "服务器过载"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "基于内容的推荐主要依赖于（ ）",
+      "answer": "物品的特征属性",
+      "options": [
+        "随机算法",
+        "评分矩阵",
+        "物品的特征属性",
+        "用户相似度"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "矩阵分解(Matrix Factorization)在推荐系统中的作用是（ ）",
+      "answer": "将用户-物品评分矩阵分解为两个低维矩阵，发现潜在因子",
+      "options": [
+        "增加特征数量",
+        "将用户-物品评分矩阵分解为两个低维矩阵，发现潜在因子",
+        "提高计算速度",
+        "降低内存消耗"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "以下哪种指标用于评估推荐列表的多样性（ ）",
+      "answer": "覆盖率(Coverage)",
+      "options": [
+        "覆盖率(Coverage)",
+        "精确率(Precision)",
+        "RMSE",
+        "召回率(Recall)"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "物品间协同过滤(Item-Based CF)的基本假设是（ ）",
+      "answer": "用户喜欢过的物品的相似物品也会被用户喜欢",
+      "options": [
+        "相似用户有相似偏好",
+        "随机推荐效果最好",
+        "先聚类再推荐",
+        "用户喜欢过的物品的相似物品也会被用户喜欢"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "皮尔逊相关系数在协同过滤中的用途是（ ）",
+      "answer": "度量用户或物品之间的相似度",
+      "options": [
+        "度量用户或物品之间的相似度",
+        "评估推荐结果准确率",
+        "处理冷启动问题",
+        "标准化评分数据"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "SVD（奇异值分解）矩阵分解的用户-物品评分矩阵R可以分解为（ ）",
+      "answer": "R = U × Σ × V^T",
+      "options": [
+        "R = U × Σ × V^T",
+        "R = U + V",
+        "R = U × V",
+        "R = Σ × V"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "FunkSVD与经典SVD在推荐系统中的主要区别是（ ）",
+      "answer": "FunkSVD只用已观测到的评分来训练，能处理大规模稀疏矩阵",
+      "options": [
+        "FunkSVD不能处理缺失值",
+        "FunkSVD只用已观测到的评分来训练，能处理大规模稀疏矩阵",
+        "FunkSVD需要完整矩阵",
+        "两者没有区别"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "用于衡量评分预测精度的常用指标是（ ）",
+      "answer": "RMSE和MAE",
+      "options": [
+        "AUC和ROC",
+        "NDCG和MRR",
+        "Precision和Recall",
+        "RMSE和MAE"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "解决用户冷启动的常用方法不包括（ ）",
+      "answer": "使用更复杂的协同过滤算法",
+      "options": [
+        "基于热门物品做初始推荐",
+        "利用用户注册信息(人口统计学)",
+        "使用更复杂的协同过滤算法",
+        "让新用户选择初始偏好标签"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "混合推荐(Hybrid Recommendation)的方法不包括（ ）",
+      "answer": "仅使用深度学习的端到端模型",
+      "options": [
+        "仅使用深度学习的端到端模型",
+        "特征混合：将一种推荐的结果作为另一种的输入特征",
+        "加权混合：融合多个推荐算法的分数",
+        "切换混合：根据不同情况使用不同算法"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "在推荐系统中，HR（Hit Rate）指标的含义是（ ）",
+      "answer": "推荐列表中至少包含一个用户实际交互过的物品的比例",
+      "options": [
+        "所有推荐物品的准确率",
+        "推荐者的薪资",
+        "推荐列表中至少包含一个用户实际交互过的物品的比例",
+        "服务器响应速度"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "排序学习(Learning to Rank)在推荐系统中的应用场景是（ ）",
+      "answer": "根据多种特征对候选推荐物品进行精细排序",
+      "options": [
+        "处理用户画像",
+        "代替矩阵分解",
+        "根据多种特征对候选推荐物品进行精细排序",
+        "生成用户特征向量"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "协同过滤算法主要分为两类：基于用户的协同过滤和基于（ ）的协同过滤",
+      "answer": "物品",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "推荐系统中常用（ ）分解方法将评分矩阵分解为用户隐向量和物品隐向量",
+      "answer": "矩阵",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "推荐系统面临三大挑战：冷启动、（ ）和实时性",
+      "answer": "稀疏性",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "RMSE（均方根误差）越小，说明评分预测的（ ）越高",
+      "answer": "精度",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "基于用户的协同过滤中，计算用户相似度的常用方法有余弦相似度和（ ）相关系数",
+      "answer": "皮尔逊",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "推荐结果中，不仅需要准确度还需要（ ）（新颖度/惊喜度），避免总是推荐相同的热门物品",
+      "answer": "多样性",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "解决稀疏性问题的常用方法有矩阵分解、（ ）和引入辅助信息",
+      "answer": "降维",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "推荐系统评估分为离线评估、用户研究和（ ）测试三个阶段",
+      "answer": "在线",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "简述协同过滤和基于内容的推荐各自的优缺点。",
+      "answer": "协同过滤：优点—不需要物品内容信息，能发现用户潜在兴趣；缺点—冷启动问题、稀疏性问题。基于内容的推荐：优点—无冷启动问题（对新物品）、可解释性强；缺点—需要物品特征描述、推荐多样性受限、对新用户存在冷启动问题。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是推荐系统中的EE问题（Exploration vs Exploitation）？如何平衡？",
+      "answer": "EE问题指探索(Exploration，推荐未接触过的内容)和利用(Exploitation，推荐已知用户喜欢的内容)之间的矛盾。平衡方法：ε-贪心策略（以ε概率随机推荐）、Thompson采样、UCB算法等，在收集新数据和最大化当前收益之间取得平衡。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "矩阵分解在推荐系统中的核心原理是什么？",
+      "answer": "矩阵分解将用户-物品评分矩阵R(m×n)分解为用户隐因子矩阵P(m×k)和物品隐因子矩阵Q(k×n)的点积，即R≈P×Q。k为潜在因子维度（远小于m,n）。优化目标最小化已知评分与预测评分的误差（通常使用SGD或ALS），同时加入正则化防止过拟合。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "物品间协同过滤(ItemCF)和用户间协同过滤(UserCF)分别适用于什么场景？",
+      "answer": "UserCF适用于用户数远小于物品数的场景（如新闻网站，用户变化大但新闻相对固定），但用户量大时计算相似度成本高。ItemCF适用于物品数远小于用户数且物品相对稳定的场景（如电商平台），物品相似度可以离线预计算且相对稳定。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "如何评估推荐系统的效果？列举主要的离线评估指标。",
+      "answer": "评估维度包括：1)准确度—RMSE/MAE(评分预测)、Precision/Recall/F1(分类)、NDCG/MAP(排序)；2)覆盖率—被推荐物品占总物品的比例；3)多样性—推荐物品间的不相似程度；4)新颖度—推荐物品的平均流行度或用户未接触过的程度；5)实时性—推荐计算的响应时间。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "enumeration",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是协同过滤中的数据稀疏性问题？有哪些缓解策略？",
+      "answer": "稀疏性问题指用户-物品评分矩阵中绝大多数元素为空（通常>99%），导致相似度计算不可靠。缓解策略：1)矩阵分解—通过低秩假设填充缺失值；2)引入辅助信息—利用用户画像/物品属性补充；3)混合推荐—结合多种算法；4)使用隐式反馈—如点击、浏览时长等替代显式评分。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "reason",
+      "difficulty": "hard"
+    },
+    {
+      "question": "简述基于深度学习的推荐系统比传统协同过滤的优势。",
+      "answer": "1)深度模型能捕获非线性用户-物品交互关系；2)可融合多模态信息（文本、图像、社交关系）；3)端到端学习减少手工特征设计；4)对序列数据（如浏览历史）能建模时序依赖（RNN/Transformer）；5)大规模推荐中表达能力更强。但也存在训练成本高、可解释性差的问题。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是NDCG（Normalized Discounted Cumulative Gain）？为什么在推荐排序中常使用它？",
+      "answer": "NDCG是衡量排序质量的指标，核心思想：相关度高的物品应排在前面，靠前的位置权重大（通过折扣因子log(i+1)实现），先计算DCG再归一化到[0,1]。相比Precision/Recall，NDCG能区分'好的排第一vs好的排第十'的差异，更适合评估Top-N推荐的真实用户体验。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是隐式反馈和显式反馈？在推荐中各有什么特点？",
+      "answer": "显式反馈：用户主动给出的评价（评分、喜欢/不喜欢），信号明确但稀疏，收集成本高。隐式反馈：从用户行为中间接推断（点击、购买、浏览时长），信号嘈杂但有丰富性和持续性，不需要用户额外操作。实际推荐系统往往以隐式反馈为主，显式反馈为辅。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "解释推荐系统中的'信息茧房(Filter Bubble)'现象及其影响。",
+      "answer": "信息茧房指推荐系统持续推荐与用户已知偏好相似的内容，导致用户接触的信息面越来越窄，无法接触到新领域或不同观点。影响：加剧社会极化、限制用户视野、错失发现新兴趣的机会。缓解方法：增加多样性推荐、引入探索机制、提供内容多样性展示。",
+      "source": "数据挖掘助学平台题库",
+      "section": "推荐系统",
+      "type": "reason",
+      "difficulty": "medium"
+    },
+    {
+      "question": "异常检测的任务是（ ）",
+      "answer": "识别与大多数数据行为显著不同的数据点",
+      "options": [
+        "对数据分类",
+        "对数据聚类",
+        "预测连续值",
+        "识别与大多数数据行为显著不同的数据点"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "孤立森林(Isolation Forest)的核心思想是（ ）",
+      "answer": "异常点更容易被随机划分孤立出来",
+      "options": [
+        "异常点更容易被随机划分孤立出来",
+        "构建多层神经网络",
+        "计算数据的统计分布",
+        "计算点之间的欧氏距离"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "基于统计的异常检测方法通常假设（ ）",
+      "answer": "正常数据服从某种概率分布",
+      "options": [
+        "所有点都是异常",
+        "异常点数量远多于正常点",
+        "正常数据服从某种概率分布",
+        "数据没有噪声"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "LOF（局部异常因子）算法的核心概念是（ ）",
+      "answer": "比较数据点与其邻居的局部密度",
+      "options": [
+        "数据点与均值的距离",
+        "比较数据点与其邻居的局部密度",
+        "主成分数量",
+        "全局数据方差"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "以下哪种场景最适合用异常检测算法处理（ ）",
+      "answer": "金融交易欺诈检测",
+      "options": [
+        "图像分类",
+        "文本翻译",
+        "音乐推荐",
+        "金融交易欺诈检测"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Z-score异常检测方法将超过多少标准差的数据视为异常（ ）",
+      "answer": "通常±3σ",
+      "options": [
+        "±2σ",
+        "±1σ",
+        "通常±3σ",
+        "±5σ"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "One-Class SVM用于异常检测的原理是（ ）",
+      "answer": "学习一个包围正常数据的边界，边界外的点为异常",
+      "options": [
+        "分类正常和异常数据",
+        "聚类正常数据",
+        "学习一个包围正常数据的边界，边界外的点为异常",
+        "使用决策树"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "基于距离的异常检测方法中，一个点被称为DB(pct,d)异常当（ ）",
+      "answer": "至少有pct%的数据点与其距离超过d",
+      "options": [
+        "KNN中前K个近邻都是异常",
+        "至少有pct%的数据点与其距离超过d",
+        "所有点距离都在d以内",
+        "距离均值超过3σ"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "异常检测中，基于密度的LOF方法相对于基于距离的方法的优势是（ ）",
+      "answer": "能检测不同密度区域内的局部异常",
+      "options": [
+        "能检测不同密度区域内的局部异常",
+        "不需要距离计算",
+        "参数更少",
+        "计算速度更快"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "孤立森林中，异常得分是根据（ ）来计算的",
+      "answer": "样本在所有树中的平均路径长度",
+      "options": [
+        "分裂特征数量",
+        "树的深度",
+        "样本在所有树中的平均路径长度",
+        "叶节点数量"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "在时间序列异常检测中，哪种方法常用（ ）",
+      "answer": "ARIMA模型结合残差分析",
+      "options": [
+        "决策树",
+        "ARIMA模型结合残差分析",
+        "Apriori",
+        "K-means"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "以下哪种情形最适合使用无监督异常检测（ ）",
+      "answer": "拥有大量数据但异常标签非常稀缺",
+      "options": [
+        "数据量非常小",
+        "拥有大量数据但异常标签非常稀缺",
+        "已知所有异常类型",
+        "已标注好的正负样本均衡"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "easy"
+    },
+    {
+      "question": "HBOS（基于直方图的异常检测）的核心优势是（ ）",
+      "answer": "计算速度快，适合高维数据的快速筛选",
+      "options": [
+        "用户无需设置任何参数",
+        "计算速度快，适合高维数据的快速筛选",
+        "只能处理低维数据",
+        "准确率最高"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "hard"
+    },
+    {
+      "question": "异常检测与二分类问题的本质区别在于（ ）",
+      "answer": "异常检测中异常样本极少且类型多样，往往没有充分的异常标签",
+      "options": [
+        "两者在数学上完全相同",
+        "异常检测只能用统计方法",
+        "异常检测中异常样本极少且类型多样，往往没有充分的异常标签",
+        "异常检测必须使用无监督方法"
+      ],
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "multiple_choice",
+      "difficulty": "medium"
+    },
+    {
+      "question": "基于距离的异常检测中，一个点如果与其他点的（ ）过大，则视为异常",
+      "answer": "距离",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "孤立森林算法通过构建多棵（ ）来判断数据点是否为异常",
+      "answer": "随机划分树",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "使用箱线图时，超出（ ）范围的值为异常",
+      "answer": "[Q1-1.5×IQR, Q3+1.5×IQR]",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "fill_in_blank",
+      "difficulty": "easy"
+    },
+    {
+      "question": "异常检测中，精度-召回率不一定适合，因为通常异常数据的（ ）极低",
+      "answer": "比例",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "在LOF算法中，如果局部异常因子LOF值（ ）1，则表明该点为异常",
+      "answer": "远大于",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "One-Class SVM中，参数ν近似控制了训练数据中被分类为（ ）的最大比例",
+      "answer": "异常",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "孤立森林中，树的深度越（ ），说明数据越难被隔离，越可能是正常点",
+      "answer": "深",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "fill_in_blank",
+      "difficulty": "medium"
+    },
+    {
+      "question": "异常检测常用两种策略：基于模型（如One-Class SVM）和基于（ ）（如孤立森林、LOF）",
+      "answer": "邻近度",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "fill_in_blank",
+      "difficulty": "hard"
+    },
+    {
+      "question": "异常检测和分类问题有什么区别？为什么异常检测通常用无监督方法？",
+      "answer": "分类问题需要标注好的正负样本，有明确的类别标签。异常检测中异常样本通常极少且种类多样，难以获取完整标注，因此常用无监督方法（如孤立森林、基于统计的方法）仅基于正常数据的分布特性来识别异常。",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "简述孤立森林算法的工作原理。",
+      "answer": "孤立森林通过递归随机划分数据构建多棵二叉树。异常点由于数量少且特征值与正常点差异大，在随机划分时更容易被孤立（路径长度更短）。所有树的平均路径长度作为异常评分依据，路径越短越可能为异常。",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "principle",
+      "difficulty": "hard"
+    },
+    {
+      "question": "基于统计的异常检测常用哪些方法？各有什么优缺点？",
+      "answer": "1)Z-score：计算每个点偏离均值的标准差数，简单快速，但假设数据服从正态分布，对离群值不够鲁棒；2)箱线图法：基于四分位数和IQR，不依赖分布假设，但只能检测单变量异常；3)Grubbs检验：正式假设检验，需要指定显著性水平。",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "enumeration",
+      "difficulty": "medium"
+    },
+    {
+      "question": "比较全局异常和局部异常的概念。为什么LOF能检测局部异常？",
+      "answer": "全局异常：相对于整个数据集显著偏离的点。局部异常：在全局尺度下看似正常，但在局部邻居范围内密度异常的点。LOF通过比较每个点和其k近邻的局部可达密度来计算异常因子：即使全局密度不同，当某点的局部密度远低于邻居时也会被识别为异常。",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "comparison",
+      "difficulty": "hard"
+    },
+    {
+      "question": "在实际应用中，如何评估异常检测模型的效果？",
+      "answer": "评估具有挑战性，因为通常缺少异常标签。方法：1)如果有少量标注，使用精确率、召回率和AUC；2)人工抽查Top-N异常评分的结果判断真伪；3)使用已知的注入异常（合成异常）进行验证；4)通过业务效果间接反馈（如检测到的欺诈交易是否真有欺诈）。",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "method",
+      "difficulty": "medium"
+    },
+    {
+      "question": "什么是One-Class SVM？它如何用于异常检测？",
+      "answer": "One-Class SVM是SVM的变体，旨在学习一个紧致边界来包围绝大多数训练数据（正常数据）。通过核函数映射到高维空间后，寻找一个超球面尽可能多地包容正常数据。预测时，边界内的点为正常，边界外的点为异常。参数ν控制被边界排除的训练数据比例。",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "principle",
+      "difficulty": "medium"
+    },
+    {
+      "question": "高维数据中异常检测面临哪些挑战？有哪些应对策略？",
+      "answer": "挑战：1)维度灾难导致所有点间距离趋于相等，距离度量失效；2)异常可能在低维子空间中才显现；3)计算复杂度剧增。应对策略：1)先降维(PCA/t-SNE)再检测；2)使用特征袋装(Feature Bagging)方法；3)使用子空间异常检测方法；4)使用对高维不敏感的算法（如孤立森林）。",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "reason",
+      "difficulty": "hard"
+    },
+    {
+      "question": "什么是基于聚类的异常检测？与直接聚类分析有什么区别？",
+      "answer": "基于聚类的异常检测通过聚类来识别异常：不属于任何簇的点（如DBSCAN的噪声点）、到最近簇中心距离过远的点、或属于小密度簇但与最近大簇距离很远的点。与直接聚类分析的目的是分组和探索不同，异常检测的目标是筛选出少数异常点。",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "comparison",
+      "difficulty": "medium"
+    },
+    {
+      "question": "在金融反欺诈场景中，异常检测面临哪些独特挑战？",
+      "answer": "1)异常多样化：欺诈模式不断变化，新型欺诈未知且无历史数据；2)类别极度不平衡：欺诈交易通常<0.1%；3)对抗性：欺诈者会主动调整行为躲避检测；4)代价敏感：漏判损失远大于误判（宁可误判也要降低漏判）；5)实时性要求：需实时判断交易是否异常。",
+      "source": "数据挖掘助学平台题库",
+      "section": "异常检测",
+      "type": "enumeration",
+      "difficulty": "hard"
+    }
+  ],
+  "metadata": {
+    "subject": "数据挖掘",
+    "version": "4.0",
+    "total_questions": 323,
+    "updated_at": "2026-07-06T16:55:09.167742",
+    "sections": [
+      "关联分析",
+      "分类与预测",
+      "异常检测",
+      "推荐系统",
+      "数据挖掘基础",
+      "数据预处理",
+      "文本挖掘",
+      "模型评估",
+      "特征工程",
+      "聚类分析"
+    ]
+  }
+}

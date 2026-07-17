@@ -1,0 +1,122 @@
+[
+  {
+    "id": "res_001",
+    "title": "数据挖掘入门：从零理解数据挖掘概念",
+    "url": "https://www.bilibili.com/video/BV154411Q7mG",
+    "category": "数据挖掘基础",
+    "type": "视频",
+    "tags": ["数据挖掘定义", "CRISP-DM流程", "数据挖掘基础"],
+    "summary": "清华大学国家级精品课，完整覆盖数据挖掘各项核心技术：数据预处理、分类、聚类、回归、关联、推荐、集成学习等，适合零基础入门",
+    "difficulty": "Lv1入门"
+  },
+  {
+    "id": "res_002",
+    "title": "数据预处理实战：Python数据清洗完全指南",
+    "url": "https://www.bilibili.com/video/BV19GRQBqE5d",
+    "category": "数据预处理",
+    "type": "视频",
+    "tags": ["数据清洗", "缺失值处理", "数据变换"],
+    "summary": "从零基础讲解Pandas数据清洗，覆盖NumPy基础、数据类型、缺失值处理、重复值删除、数据变换等核心操作",
+    "difficulty": "Lv2中等"
+  },
+  {
+    "id": "res_003",
+    "title": "Apriori算法详解与Python实现",
+    "url": "https://www.bilibili.com/video/BV1H1myB7E3z",
+    "category": "关联分析",
+    "type": "视频",
+    "tags": ["关联分析", "Apriori算法", "频繁项集"],
+    "summary": "巨无敌详细版Apriori算法讲解，深入解读支持度、置信度、提升度和强关联规则挖掘流程",
+    "difficulty": "Lv2中等"
+  },
+  {
+    "id": "res_004",
+    "title": "决策树与随机森林：从理论到实战",
+    "url": "https://www.bilibili.com/video/BV1n7z1YiE7i",
+    "category": "分类与预测",
+    "type": "视频",
+    "tags": ["决策树", "随机森林", "集成学习"],
+    "summary": "从原理推导到代码复现，全面讲解决策树算法概述、信息熵、信息增益、随机森林集成方法，适合初学者",
+    "difficulty": "Lv2中等"
+  },
+  {
+    "id": "res_005",
+    "title": "K-means聚类算法深度剖析",
+    "url": "https://www.bilibili.com/video/BV1V44y1u7mJ",
+    "category": "聚类分析",
+    "type": "视频",
+    "tags": ["K-means算法", "聚类评估", "DBSCAN算法"],
+    "summary": "K-means聚类算法清晰讲解（带算例），从算法原理到K值选择，配合案例实操演示",
+    "difficulty": "Lv2中等"
+  },
+  {
+    "id": "res_006",
+    "title": "特征工程完全指南",
+    "url": "https://www.bilibili.com/video/BV1qG4y1i7ng",
+    "category": "特征工程",
+    "type": "视频",
+    "tags": ["特征选择", "PCA降维", "特征构造"],
+    "summary": "Kaggle上分必备特征工程技巧精讲，涵盖数据清洗、特征衍生、特征筛选、特征降维等核心方法",
+    "difficulty": "Lv2中等"
+  },
+  {
+    "id": "res_007",
+    "title": "模型评估指标全解析",
+    "url": "https://www.bilibili.com/video/BV1eSAse4EC8",
+    "category": "模型评估",
+    "type": "视频",
+    "tags": ["交叉验证", "混淆矩阵", "ROC与AUC"],
+    "summary": "分类模型评估指标大总结，详细讲解混淆矩阵、准确度、精确度、召回率、F1分数和ROC-AUC曲线",
+    "difficulty": "Lv2中等"
+  },
+  {
+    "id": "res_008",
+    "title": "TF-IDF与文本分类实战",
+    "url": "https://www.bilibili.com/video/BV1PnNHeqEpo",
+    "category": "文本挖掘",
+    "type": "视频",
+    "tags": ["TF-IDF", "文本挖掘", "情感分析"],
+    "summary": "使用TF-IDF方法处理真实评论数据案例，包含分词处理、特征提取与文本分类完整流程，附带代码",
+    "difficulty": "Lv2中等"
+  },
+  {
+    "id": "res_009",
+    "title": "推荐系统入门：协同过滤算法实现",
+    "url": "https://www.bilibili.com/video/BV1qwo9YhE8C",
+    "category": "推荐系统",
+    "type": "视频",
+    "tags": ["协同过滤", "矩阵分解", "推荐评估"],
+    "summary": "基于用户的协同过滤推荐算法头条推荐系统实战，从原理到代码实现，适合新手入门推荐系统",
+    "difficulty": "Lv2中等"
+  },
+  {
+    "id": "res_010",
+    "title": "异常检测技术综述",
+    "url": "https://www.bilibili.com/video/BV1cZYdzZE3b",
+    "category": "异常检测",
+    "type": "视频",
+    "tags": ["异常检测", "孤立森林", "离群点检测"],
+    "summary": "异常检测算法教程完整讲解，从Fraudar算法原理到代码全解析，系统介绍异常检测核心方法",
+    "difficulty": "Lv3高阶"
+  },
+  {
+    "id": "res_011",
+    "title": "SVM支持向量机：从数学原理到代码实现",
+    "url": "https://www.bilibili.com/video/BV14FdFBUEME",
+    "category": "分类与预测",
+    "type": "视频",
+    "tags": ["支持向量机", "核函数", "分类与预测"],
+    "summary": "全网最详细的SVM支持向量机算法讲解，从原理推导到实验分析，通俗易懂覆盖核函数、软间隔等核心概念",
+    "difficulty": "Lv3高阶"
+  },
+  {
+    "id": "res_012",
+    "title": "数据挖掘常见误区与避坑指南",
+    "url": "https://www.bilibili.com/video/BV164411b7dx",
+    "category": "数据挖掘基础",
+    "type": "视频",
+    "tags": ["数据挖掘基础", "数据挖掘应用", "模型评估"],
+    "summary": "吴恩达机器学习经典课程，涵盖过拟合与欠拟合诊断、偏差与方差分析、学习曲线、数据泄露预防、误差分析等实用避坑技巧",
+    "difficulty": "Lv2中等"
+  }
+]

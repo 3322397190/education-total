@@ -1,0 +1,116 @@
+[
+  {
+    "category": "数据挖掘基础",
+    "description": "数据挖掘的基本概念与核心流程，是所有后续学习的基础",
+    "prerequisites": [],
+    "tags": [
+      {"name": "数据挖掘定义", "difficulty": "Lv1入门", "description": "理解数据挖掘的基本定义与核心任务", "prerequisites": []},
+      {"name": "CRISP-DM流程", "difficulty": "Lv1入门", "description": "掌握跨行业数据挖掘标准流程的六个阶段", "prerequisites": ["数据挖掘定义"]},
+      {"name": "与机器学习的区别", "difficulty": "Lv1入门", "description": "辨析数据挖掘与机器学习、统计学的联系与区别", "prerequisites": ["数据挖掘定义"]},
+      {"name": "数据类型", "difficulty": "Lv2中等", "description": "了解结构化、半结构化、非结构化数据的特征", "prerequisites": ["数据挖掘定义"]},
+      {"name": "数据挖掘应用", "difficulty": "Lv2中等", "description": "了解数据挖掘在各行业的典型应用场景", "prerequisites": ["CRISP-DM流程"]}
+    ]
+  },
+  {
+    "category": "数据预处理",
+    "description": "数据清洗与准备技术，是高质量分析的保障",
+    "prerequisites": ["数据挖掘基础"],
+    "tags": [
+      {"name": "数据清洗", "difficulty": "Lv1入门", "description": "处理缺失值、噪声数据和重复数据的方法", "prerequisites": []},
+      {"name": "数据集成", "difficulty": "Lv2中等", "description": "多源数据合并与冗余处理技术", "prerequisites": ["数据清洗"]},
+      {"name": "数据变换", "difficulty": "Lv2中等", "description": "数据标准化、归一化与离散化方法", "prerequisites": ["数据清洗"]},
+      {"name": "数据规约", "difficulty": "Lv2中等", "description": "降维和抽样策略，减少数据量同时保持信息", "prerequisites": ["数据变换"]},
+      {"name": "特征编码", "difficulty": "Lv2中等", "description": "类别型特征编码、One-Hot编码等方法", "prerequisites": ["数据清洗"]}
+    ]
+  },
+  {
+    "category": "关联分析",
+    "description": "挖掘数据中频繁出现的模式和关联关系",
+    "prerequisites": ["数据挖掘基础"],
+    "tags": [
+      {"name": "频繁项集", "difficulty": "Lv1入门", "description": "理解支持度、置信度与频繁项集的基本概念", "prerequisites": []},
+      {"name": "Apriori算法", "difficulty": "Lv2中等", "description": "先验原理与逐层搜索的经典频繁项集挖掘算法", "prerequisites": ["频繁项集"]},
+      {"name": "FP-Growth算法", "difficulty": "Lv2中等", "description": "基于FP树的高效频繁模式增长算法", "prerequisites": ["Apriori算法"]},
+      {"name": "关联规则评估", "difficulty": "Lv2中等", "description": "提升度、杠杆率等关联规则评价指标", "prerequisites": ["Apriori算法"]},
+      {"name": "序列模式挖掘", "difficulty": "Lv3高阶", "description": "挖掘时间序列中的频繁模式", "prerequisites": ["Apriori算法"]}
+    ]
+  },
+  {
+    "category": "分类与预测",
+    "description": "构建模型对未知数据进行类别预测",
+    "prerequisites": ["数据预处理"],
+    "tags": [
+      {"name": "决策树", "difficulty": "Lv1入门", "description": "ID3、C4.5、CART等决策树算法的原理与实现", "prerequisites": []},
+      {"name": "朴素贝叶斯", "difficulty": "Lv2中等", "description": "基于贝叶斯定理的概率分类方法", "prerequisites": []},
+      {"name": "K近邻算法", "difficulty": "Lv1入门", "description": "基于距离度量的惰性学习分类算法", "prerequisites": []},
+      {"name": "支持向量机", "difficulty": "Lv2中等", "description": "最大间隔分类器与核技巧", "prerequisites": ["决策树"]},
+      {"name": "集成学习", "difficulty": "Lv3高阶", "description": "随机森林、XGBoost等Bagging与Boosting方法", "prerequisites": ["决策树"]}
+    ]
+  },
+  {
+    "category": "聚类分析",
+    "description": "将数据对象划分为有意义的簇",
+    "prerequisites": ["数据挖掘基础"],
+    "tags": [
+      {"name": "K-means算法", "difficulty": "Lv1入门", "description": "基于原型的划分聚类算法", "prerequisites": []},
+      {"name": "层次聚类", "difficulty": "Lv2中等", "description": "凝聚式与分裂式层次聚类方法", "prerequisites": ["K-means算法"]},
+      {"name": "DBSCAN算法", "difficulty": "Lv2中等", "description": "基于密度的空间聚类算法及应用", "prerequisites": ["K-means算法"]},
+      {"name": "聚类评估", "difficulty": "Lv2中等", "description": "轮廓系数、CH指标的聚类质量评估方法", "prerequisites": ["K-means算法"]},
+      {"name": "高斯混合模型", "difficulty": "Lv3高阶", "description": "基于概率模型的软聚类方法", "prerequisites": ["K-means算法"]}
+    ]
+  },
+  {
+    "category": "特征工程",
+    "description": "从原始数据中构造高质量特征的技术",
+    "prerequisites": ["数据预处理"],
+    "tags": [
+      {"name": "特征选择", "difficulty": "Lv2中等", "description": "过滤法、包裹法、嵌入法等特征选择策略", "prerequisites": []},
+      {"name": "PCA降维", "difficulty": "Lv2中等", "description": "主成分分析的原理与应用", "prerequisites": []},
+      {"name": "特征构造", "difficulty": "Lv2中等", "description": "特征交叉、多项式特征等构造方法", "prerequisites": ["特征选择"]},
+      {"name": "特征重要性", "difficulty": "Lv2中等", "description": "评估特征对模型预测贡献的方法", "prerequisites": ["特征选择"]}
+    ]
+  },
+  {
+    "category": "模型评估",
+    "description": "评估和比较数据挖掘模型性能的方法",
+    "prerequisites": ["分类与预测"],
+    "tags": [
+      {"name": "交叉验证", "difficulty": "Lv2中等", "description": "K折交叉验证与留一法评估策略", "prerequisites": []},
+      {"name": "混淆矩阵", "difficulty": "Lv1入门", "description": "理解TP/FP/TN/FN及衍生指标", "prerequisites": []},
+      {"name": "ROC与AUC", "difficulty": "Lv2中等", "description": "ROC曲线绘制与AUC面积解释", "prerequisites": ["混淆矩阵"]},
+      {"name": "偏差方差权衡", "difficulty": "Lv3高阶", "description": "理解过拟合、欠拟合与偏差-方差分解", "prerequisites": ["交叉验证"]}
+    ]
+  },
+  {
+    "category": "文本挖掘",
+    "description": "从非结构化文本数据中提取有价值信息",
+    "prerequisites": ["数据预处理"],
+    "tags": [
+      {"name": "TF-IDF", "difficulty": "Lv1入门", "description": "词频-逆文档频率的文本特征提取", "prerequisites": []},
+      {"name": "主题模型LDA", "difficulty": "Lv3高阶", "description": "隐含狄利克雷分布的主题建模方法", "prerequisites": ["TF-IDF"]},
+      {"name": "情感分析", "difficulty": "Lv2中等", "description": "基于词典和机器学习的情感分析技术", "prerequisites": ["TF-IDF"]},
+      {"name": "词向量", "difficulty": "Lv3高阶", "description": "Word2Vec等分布式语义表示方法", "prerequisites": ["TF-IDF"]}
+    ]
+  },
+  {
+    "category": "推荐系统",
+    "description": "根据用户偏好进行个性化内容推荐",
+    "prerequisites": ["数据挖掘基础"],
+    "tags": [
+      {"name": "协同过滤", "difficulty": "Lv2中等", "description": "基于用户和基于物品的协同过滤算法", "prerequisites": []},
+      {"name": "基于内容的推荐", "difficulty": "Lv2中等", "description": "利用物品特征进行相似度匹配的推荐方法", "prerequisites": []},
+      {"name": "矩阵分解", "difficulty": "Lv3高阶", "description": "SVD等矩阵分解技术在推荐中的应用", "prerequisites": ["协同过滤"]},
+      {"name": "推荐评估", "difficulty": "Lv2中等", "description": "准确率、召回率、NDCG等评估指标", "prerequisites": ["协同过滤"]}
+    ]
+  },
+  {
+    "category": "异常检测",
+    "description": "识别数据中显著偏离正常模式的异常点",
+    "prerequisites": ["数据挖掘基础"],
+    "tags": [
+      {"name": "统计方法", "difficulty": "Lv2中等", "description": "基于Z-score和箱线图的统计异常检测", "prerequisites": []},
+      {"name": "基于距离的方法", "difficulty": "Lv2中等", "description": "基于KNN距离的异常检测", "prerequisites": ["统计方法"]},
+      {"name": "孤立森林", "difficulty": "Lv3高阶", "description": "基于树的隔离异常检测算法", "prerequisites": ["基于距离的方法"]}
+    ]
+  }
+]
